@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Answer Sheets</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <main class="container">
+        <h1>AI-Assisted Descriptive Answer Verification</h1>
+        <h2>Upload Answer Sheets</h2>
+
+        <form method="POST"
+              action="{{ url_for('home2') }}"
+              enctype="multipart/form-data">
+
+            <label for="answer_key">Upload Answer Key (PDF or image)</label>
+            <br>
+            <input type="file" id="answer_key" name="answer_key"
+                   accept=".pdf,.png,.jpg,.jpeg" required>
+
+            <br><br>
+
+            <label for="student_sheet">Upload Student Answer Sheet (PDF or image)</label>
+            <br>
+            <input type="file" id="student_sheet" name="student_sheet"
+                   accept=".pdf,.png,.jpg,.jpeg" required>
+
+            <br><br>
+
+            <button type="submit">Start Evaluation</button>
+        </form>
+
+        <br>
+        <a href="{{ url_for('dashboard') }}">Back to Dashboard</a>
+    </main>
+</body>
+</html>

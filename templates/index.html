@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Answer Verification System</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    <script defer
+            src="{{ url_for('static', filename='js/script.js') }}">
+    </script>
+</head>
+
+<body>
+    <main class="container">
+
+        <h1>AI-Assisted Answer Verification System</h1>
+
+        <p>
+            AI-assisted verification of descriptive answers
+            and revaluation recommendations.
+        </p>
+
+        {% if error %}
+            <p class="notice">{{ error }}</p>
+        {% endif %}
+
+        <hr>
+
+        <h2>Welcome, Teacher!</h2>
+
+        <p>Please register or log in to continue.</p>
+
+        <div class="navigation-buttons">
+
+            <a class="button" href="{{ url_for('register') }}">
+                Teacher Registration
+            </a>
+
+            <a class="button" href="{{ url_for('login') }}">
+                Teacher Login
+            </a>
+
+        </div>
+
+        <hr>
+
+        <p class="muted">
+            AI-generated marks are preliminary recommendations.
+            A teacher must make the final evaluation decision.
+        </p>
+
+    </main>
+</body>
+</html>

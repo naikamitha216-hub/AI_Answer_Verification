@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Evaluation Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>AI-Assisted Descriptive Answer Verification
+    
+            and Revaluation Recommendation System
+
+        </h1>
+
+        <p>Overview of saved answer-sheet evaluations.</p>
+
+<!-- Dashboard Navigation Buttons -->
+
+<div class="navigation-buttons">
+
+    <a class="button" href="{{ url_for('home2') }}">
+        📤 Upload
+    </a>
+
+    <a class="button" href="{{ url_for('dashboard') }}">
+        📊 Dashboard
+    </a>
+
+    <a class="button" href="{{ url_for('history') }}">
+        📋 Evaluation History
+    </a>
+
+  <a class="button" href="{{ url_for('ai_results') }}">🤖 AI Results</a>
+
+    <form action="{{ url_for('logout') }}"
+          method="POST"
+          style="display:inline;">
+        <button type="submit">🚪 Logout</button>
+    </form>
+
+</div> 
+        <!-- Display saved evaluation records -->
+        {% if evaluations is defined and evaluations %}
+
+            <h2>Saved Evaluations</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Student</th>
+                        <th>Subject</th>
+                        <th>Date</th>
+                        <th>AI Results</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    {% for item in evaluations %}
+
+                        <tr>
+                            <td>{{ item["id"] }}</td>
+                            <td>{{ item["student_name"] }}</td>
+                            <td>{{ item["subject"] }}</td>
+                            <td>{{ item["evaluation_date"] }}</td>
+                            <td>
+                                <a class="button"
+                                 href="{{ url_for('view_evaluation', evaluation_id=item['id']) }}">
+                                 View AI Results
+                                </a>
+                             </td>
+                             <td>
+    
+                                <form
+       
+                                action="{{ url_for('delete_evaluation', evaluation_id=item['id']) }}"
+        
+                                method="POST"
+        
+                                onsubmit="return confirm('Are you sure you want to delete this evaluation?');">
+
+        
+        
+                                 <button type="submit" class="button">
+           
+                                    Delete
+        
+                                </button>
+
+    
+                            </form>
+
+                        </td>
+                        </tr>
+
+                    {% endfor %}
+
+                </tbody>
+
+            </table>
+
+        {% else %}
+
+            <div class="notice">
+                <p>No dashboard data was supplied by the route yet.</p>
+                <p>Open Evaluation History to view saved evaluation records.</p>
+            </div>
+
+        {% endif %}
+
+        <!-- Footer -->
+        <p class="muted">
+            AI-Assisted Descriptive Answer Verification and
+            Revaluation Recommendation System
+        </p>
+
+    </main>
+
+</body>
+
+</html>

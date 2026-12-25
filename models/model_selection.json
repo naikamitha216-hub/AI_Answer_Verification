@@ -1,0 +1,18 @@
+{
+    "selected_model": "LightGBM",
+    "selection_metric": "validation_MAE",
+    "validation_results": {
+        "MLP": {
+            "MAE": 0.3089475054542705,
+            "RMSE": 0.36996475524914113,
+            "Exact Agreement (%)": 3.679955394480067,
+            "Within 0.10 (%)": 16.67131307499303
+        },
+        "LightGBM": {
+            "MAE": 0.2797364002494131,
+            "RMSE": 0.3387910000825573,
+            "Exact Agreement (%)": 2.676331195985503,
+            "Within 0.10 (%)": 19.375522720936715
+        }
+    }
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Teacher Login</title>
+
+    <!-- CSS stylesheet -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <main class="container" style="max-width: 480px;">
+
+        <h1>Teacher Login</h1>
+
+        <p class="muted">
+            Sign in to access the teacher dashboard.
+        </p>
+
+        <!-- Display error message if login fails -->
+        {% if error %}
+            <p class="notice">{{ error }}</p>
+        {% endif %}
+
+        <!-- Teacher login form -->
+        <form method="POST" action="{{ url_for('login') }}">
+
+            <label for="username">Username</label>
+            <br>
+
+            <input
+                id="username"
+                name="username"
+                type="text"
+                placeholder="Enter username"
+                required
+            >
+
+            <br><br>
+
+            <label for="password">Password</label>
+            <br>
+
+            <input
+                id="password"
+                name="password"
+                type="password"
+                placeholder="Enter password"
+                required
+            >
+
+            <br><br>
+
+            <button type="submit">
+                Continue
+            </button>
+
+        </form>
+
+        <br>
+
+        <!-- Return to upload page -->
+        <a class="button" href="/">
+            Back to Upload
+        </a>
+
+    </main>
+
+</body>
+</html>

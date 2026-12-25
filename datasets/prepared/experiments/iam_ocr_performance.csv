@@ -1,0 +1,84 @@
+Image_ID,Actual_Text,OCR_Text,Transcription_Status,OCR_Status,CER,WER
+a02-000-00,"MR. Macmillan has picked a strong "" brains trust """,Lhe Jaci Jes fr Ke a Hg “bras potest”,ok,Success,0.5777777777777777,1.0
+a03-006-04,"or so and though so far , apart from joint action",Y 10 and tMerigh go far Geis} rte. port achon,ok,Success,0.46808510638297873,0.8
+a03-050-07,television techniques and is being coached,,ok,Success,0.9285714285714286,1.0
+a04-023-04,"State , gave a 90-minute briefing on the Vienna talks to the","Stade, gave 4 ©- mitude bye fit ou the Yeung talks b the",ok,Success,0.3157894736842105,0.7272727272727273
+a04-089-05,whether at Holy Loch or elsewhere on,Lu helher al Holy Lech Gv elsew here Ov,ok,Success,0.2777777777777778,1.1428571428571428
+a05-044-01,"Progressive party , Dr. Steytler , in Port","RO Q uae Oe pow by , De. Shay k les , Le tA",ok,Success,0.7027027027027027,2.0
+a05-104-09,"bingo-parlour . ""","2a SO — pomlaur, -",ok,Success,0.6666666666666666,3.0
+a06-057-00,"This seemed to infuriate Mr. Fell even more . "" I cannot be told",JHI5 SEEMED To iNFURIATE MR. FELL EVEN MORE. | CANNOT BE ToLD,ok,Success,0.06779661016949153,0.16666666666666666
+a06-152-04,# of East Germany into West,opt— of East Gewnang nto lest,ok,Success,0.36,0.8
+b01-073-05,understood . The Sudan's concern for its,pu cdlerclood. = Gm Sudau's COU cerry bor its,ok,Success,0.40540540540540543,1.1666666666666667
+b02-097-05,and not a day too soon . There can seldom have,,ok,Success,0.9318181818181818,1.0
+b04-047-03,Scot - and so were four of his predecessors this # century .,Suk - ond ne mere fr of Ma pudeewrr the Cp hing,ok,Success,0.5,1.0
+b04-162-07,Welensky has lost all patience with his,ele sleg Lies Bask all pecheerce wa Bas,ok,Success,0.5384615384615384,1.0
+b06-036-02,"control . Nato , far from being a means of controlling","contro), Neb, fy fom being 3 MEANS Of cositealiny",ok,Success,0.28,0.6666666666666666
+b06-087-02,was shown at the Scottish Trades Union,LIOL shouu oJ i So VW) sh Unecks len a0,ok,Success,0.6842105263157895,1.4285714285714286
+c02-022-02,"poor monk for his miracle , and as a","pot Wouk FOV hug Un(2ce , ALA WM Qu",ok,Success,0.5294117647058824,1.0
+c03-000f-05,"Miss Delaney of the script , and the great",,ok,Success,0.925,1.0
+c03-016b-06,"is incoherently , clumsily , but half shyly and",,ok,Success,0.9302325581395349,1.0
+c03-081d-08,"exacting role , that of the sergeant , gives",,ok,Success,0.925,1.0
+c04-017-00,"But 6,000 miles seems a heck of a way to go","Bt 6,000 wiles Seems x lech. ad x vny eo,",ok,Success,0.3333333333333333,0.8181818181818182
+c04-122-07,"T V , film and stage production work .","WW Gm ond shane produchon work,",ok,Success,0.3235294117647059,0.8571428571428571
+c06-039-04,""" Ireland will put a shillelagh into orbit , Israel","idan uit puta ahitliélagh wio ott, erat",ok,Success,0.44680851063829785,1.0
+c06-128-00,ON a March evening in 1932 in the New,ON a Maron RUNG In A982 IN Me Ww,ok,Success,0.35135135135135137,0.5555555555555556
+d03-117-01,orchards to the vital question of water,or cltuctn fo Ve v4 georollte 4/ LItey,ok,Success,0.6923076923076923,1.1428571428571428
+d04-075-03,"called "" the going-out of the land of",cofled ‘Tho goiug ou of He loud ot,ok,Success,0.29411764705882354,1.0
+d05-040-03,and so was the office of a bishop . Altars should be,anh nt an Br thar oh a beep. Uber ohuhd he,ok,Success,0.56,0.9090909090909091
+d06-063-04,held a high and responsible office lived in,"bel! 2 Ligh ancl raspoutrble opie Livecs 12,",ok,Success,0.3953488372093023,1.0
+d07-089-03,by the Gemara in support of R. Joshua b.,,ok,Success,0.9473684210526315,1.0
+e01-062-02,from heavy to fine can fulfil a variety of,from heavy Ws fire can fulfil a vateby of,ok,Success,0.14285714285714285,0.3333333333333333
+e02-086-09,made enormously .,"mae t/osjm vusly,",ok,Success,0.4666666666666667,1.5
+e04-052-07,and cut to shape later .,and cut to shoyé later,ok,Success,0.13636363636363635,0.2
+e06-006-00,The effect of bottom congestion due to,the Cffect of bottom Congestion Cue to,ok,Success,0.05263157894736842,0.2857142857142857
+e07-000-06,cide poisoning .,,ok,Success,0.8571428571428571,1.0
+e07-101-00,One big advantage of soil blocks is an obvious,,ok,Success,0.9347826086956522,1.0
+f01-147-08,the neuro-physiologists .,"HQ WLLL plysicoaists,",ok,Success,0.5,1.5
+f04-004-03,grief-stricken duty formally to identify Elizabeth,"pif atcha daly Arnal eid, gale",ok,Success,0.673469387755102,1.0
+f07-013-00,The truth is that good food offers a,the hulk is dhe Sood food of(@s an,ok,Success,0.3333333333333333,0.625
+f07-036-08,medicinal qualities .,,ok,Success,0.8947368421052632,1.0
+g01-034-03,"who usually supplied the hard cash , might","who usually supple’ the hard cash, might",ok,Success,0.05,0.14285714285714285
+g04-026-01,any idea of reading music . This was the village doctor who was an,,ok,Success,0.953125,1.0
+g04-095-00,Speaking of churchwardens and children leads,Spenbag y A Gee a and dh bdrer bees,ok,Success,0.5681818181818182,1.3333333333333333
+g06-011i-06,man was a priest : here the priest is 1superceded by,ner was oa paest: Loe the priesl it 1 superce che kay,ok,Success,0.36,1.0
+g06-018g-03,"Arthur , ' to find this place agree with me better than Naples .","Cdk, ‘hor ferd Per place ago wilh re heler Mar Naples",ok,Success,0.43103448275862066,0.8181818181818182
+g06-026h-02,that ever was . But he has not one word of English . ',Hyak cow was. Buk he bay ae ay vserd of Ghaicyt,ok,Success,0.5416666666666666,0.7272727272727273
+g06-031i-04,"great at the return of Ultratoryism , that the Commons","went al dle veleun of Vitira tonyirm, thet the Commons",ok,Success,0.3269230769230769,0.7777777777777778
+g06-037h-01,& that all may go well . Sir R. Peel was,"EK doot all way Jo well, Ge R. Rel reas",ok,Success,0.42857142857142855,0.7777777777777778
+g06-042e-03,"himself to be on the point of death , the new German","Wionsel§ to be om Hae poriat of oltodlr, Hee www Qerunau,",ok,Success,0.48,0.7272727272727273
+g06-045h-05,himself was being treated under a doctor who,,ok,Success,0.9318181818181818,1.0
+g06-047i-01,Burdett described to Anglesey a year or two later as,‘(Sur olett oles arte to Angle Sty a year ow two later as,ok,Success,0.2692307692307692,0.7
+g06-050i-00,Mauro's first action was to write to his revered master,Moire £ Lirst action war to write b his revereel mane,ok,Success,0.24074074074074073,0.6
+g07-000a-00,"WHEN HE SAW TRELAWNY'S PRINTED LETTER ,","NHEWN HE CAD TPELAWNY © PWHOTED LETCED,",ok,Success,0.3055555555555556,0.8333333333333334
+h06-085-04,machine has recently been developed for,mochine has pecent by leew diveloped for,ok,Success,0.1794871794871795,0.8333333333333334
+h07-028-03,on the town centres with a,ean tAt fOowNv cenfes with a,ok,Success,0.34615384615384615,0.6666666666666666
+h07-057a-07,opportunities offered by the new towns .,sppartuabes eed by ic yoy Lengued .,ok,Success,0.6052631578947368,0.8333333333333334
+j04-024-06,of the strontium sulphate is incomplete . Using,"of the skyonbluan sulphate is incomaete, Usinn p",ok,Success,0.24444444444444444,0.5714285714285714
+j06-000-05,possible to find some regularity in the,pos sible 5 bs wal SOME requllo.n' ty [vn the,ok,Success,0.38461538461538464,1.1428571428571428
+j07-009-02,cabin coolers . Although in this case the heat transfer,cobiu cookers . Aktheugh iu this case the het frauwsfer,ok,Success,0.18867924528301888,0.6666666666666666
+k04-126-02,"' I see . I know how to deal with people like that , '",Es stl. a bnow how #0 dal wish 9 Loo Le Lite phat’,ok,Success,0.3695652173913043,1.0909090909090908
+k07-158-05,of him - a woman must be a bit,of hm a woman anucgl f€ a tr,ok,Success,0.39285714285714285,0.5
+l04-012-07,world that mattered .,,ok,Success,0.9473684210526315,1.0
+l04-124-03,moment he walked out of here we haven't a,oarnarar AR walkeds ouk of ae we Waren a,ok,Success,0.425,0.6666666666666666
+l07-111-04,He was there punctually . Dressed,"He was there punctualty, Dre sed",ok,Success,0.06451612903225806,0.6
+m01-038-04,"the Earth's imaginary longitudes , moving",,ok,Success,0.9210526315789473,1.0
+m01-149-02,"But not for long , for soon pedestrians and cars flocked upon",But ul for fou for Dooupedac aus ava cas Flocued upow,ok,Success,0.3389830508474576,0.7272727272727273
+m02-102-04,were now being bought forward in their,,ok,Success,0.9210526315789473,1.0
+m04-012-08,returning to her home town as a,Wife ving to hie he me town aS Go,ok,Success,0.3870967741935484,0.8571428571428571
+m04-138-05,from their lethargy . Something was,,ok,Success,0.9393939393939394,1.0
+m06-056-04,"the boneless arms added , ' Some may be born wrong ,","tue boneless arms addad,; Some Movs lee born PONG ,",ok,Success,0.1956521739130435,0.5555555555555556
+n02-000-04,the party was over . Piers came strolling out to,"Lie e~4 Was ove. Ros came SNe ULive, out to",ok,Success,0.391304347826087,0.6666666666666666
+n02-114-04,island I needn't tell you that Sir John,"\s wk Lancia l LO ex Lal %, 59",ok,Success,0.7368421052631579,1.0
+n03-113-02,drag the boat ashore and turn,,ok,Success,0.9310344827586207,1.0
+n04-092-08,the Courier .,the Courier -,ok,Success,0.0,0.0
+n06-074-04,"near me . "" Yes , "" I said . "" It 'll be here to-",liv Ve. “Ye L sala. 140 he Vee to-,ok,Success,0.4857142857142857,0.9
+n06-182-06,"rest . "" I guess we 'd better hold onto the gold",pet. Lo guess wve'ol beter held ove Ke GHA,ok,Success,0.3953488372093023,0.9
+p03-023-00,"She was engaged to Nigel , had been for two years .","She was engagert to Niget , hack been for Wo Yeats",ok,Success,0.14893617021276595,0.5
+p03-135-06,"you . """,yu.,ok,Success,0.3333333333333333,1.0
+p06-088-07,touched him after the cold wind,,ok,Success,0.9354838709677419,1.0
+r03-065-04,"property you intend to purchase . "" She revised",camel =| om in teri to purchase. She revised,ok,Success,0.27906976744186046,0.5714285714285714
+r06-053-02,who hid himself in a bush and imitated,Who hid Livwsdlf & G Bbyoh aud wstited,ok,Success,0.39473684210526316,0.75
+r06-126-07,chamber ; and Philip and I waited with,,ok,Success,0.9166666666666666,1.0
+a01-043-02,defended the appointment of a Negro as,Ae fre lee/ Ke ap por hirer [ ef a Meee 7,ok,Success,0.6052631578947368,1.4285714285714286
+a01-063u-02,The President will probably discuss the,The “Pun gicro we wk prada buy oie or2o Mi,ok,Success,0.6666666666666666,1.5
+a01-102-10,with bills of cost .,,ok,Success,1.0,1.0

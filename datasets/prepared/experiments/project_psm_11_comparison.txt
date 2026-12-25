@@ -1,0 +1,43 @@
+STUDENT ANSWER SHEET — DESCRIPTIVE ANSWERS
+
+Q1. Explain the different phases of the Software Development Life Cycle (SDLC).
+
+The Software Development Life Cycle is a systematic process used to develop software. The main
+
+phases are requirement analysis, system design, implementation, testing, deployment and maintenance.
+
+During requirement analysis, user needs are collected. In design, the system architecture and modules
+
+are planned. Implementation involves coding. Testing finds defects. Deployment delivers the software to
+
+users, while maintenance fixes problems and adds improvements.
+
+Teacher Marks: 5/5
+
+Q2. Explain black-box testing and white-box testing with examples.
+
+Black-box testing checks the functionality of software without examining its internal code. The tester
+
+provides inputs and checks the expected outputs. White-box testing examines the internal structure, logic
+
+and code of a program. It tests statements, branches and conditions. For example, login functionality can
+
+be tested using valid and invalid credentials in black-box testing, while different branches of the login
+
+code can be tested using white-box testing.
+
+Teacher Marks: 5/5
+
+Q3. What is requirements engineering? Explain its major activities.
+
+Requirements engineering is the process of identifying, analysing, documenting and validating the
+
+requirements of a software system. Its major activities include requirements elicitation, analysis,
+
+specification, validation and management. Elicitation collects requirements from stakeholders. Analysis
+
+studies and prioritizes them. Specification documents the requirements. Validation checks correctness
+
+and completeness, while management handles changes throughout the project.
+
+Teacher Marks: 4/5

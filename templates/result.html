@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Evaluation Results</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    <style>
+        .result-card {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background: #222;
+            color: white;
+        }
+
+        .revaluation {
+            color: #b02a37;
+            font-weight: bold;
+        }
+
+        .no-revaluation {
+            color: #198754;
+            font-weight: bold;
+        }
+
+        .feedback-box {
+            background: #f3f4f6;
+            padding: 15px;
+            border-radius: 8px;
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+            line-height: 1.6;
+        }
+
+        .reference-box {
+            background: #eef5ff;
+            padding: 15px;
+            border-left: 4px solid #0d6efd;
+            border-radius: 5px;
+            line-height: 1.6;
+            overflow-wrap: anywhere;
+        }
+
+        .section-heading {
+            margin-top: 25px;
+        }
+
+        .model-heading {
+            color: #0d6efd;
+            margin-top: 25px;
+        }
+
+        .model-predictions {
+            line-height: 1.9;
+            font-size: 14px;
+        }
+
+        .model-predictions strong {
+            color: #333;
+        }
+
+        .final-source {
+            color: #0d6efd;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<main class="container">
+
+    <h1>AI-Assisted Answer Verification Result</h1>
+
+    {% if evaluation_id is defined %}
+        <p>
+            <strong>Evaluation ID:</strong>
+            {{ evaluation_id }}
+        </p>
+    {% endif %}
+
+    {% if evaluation is defined and evaluation %}
+
+        <p>
+            <strong>Student:</strong>
+            {{ evaluation["student_name"] }}
+        </p>
+
+        <p>
+            <strong>Subject:</strong>
+            {{ evaluation["subject"] }}
+        </p>
+
+    {% endif %}
+
+    {% if results %}
+
+        {% for row in results %}
+
+            <section class="result-card">
+
+                <h2>
+                    Question:
+                    {{ row["question"] if row["question"] is defined else row["question_number"] }}
+                </h2>
+
+                <!-- Evaluation Metrics -->
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Evaluation Metric</th>
+                            <th>Result</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Word Match</td>
+                            <td>
+                                {% if row["accuracy"] is defined and row["accuracy"] is not none %}
+                                    {{ row["accuracy"]|round(2) }}%
+                                {% else %}
+                                    Not available
+                                {% endif %}
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Semantic Similarity (MiniLM)</td>
+                            <td>
+                                {% if row["semantic_similarity"] is defined and row["semantic_similarity"] is not none %}
+                                    {{ (row["semantic_similarity"] * 100)|round(2) }}%
+                                {% else %}
+                                    Not available
+                                {% endif %}
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Selected ML Model</td>
+                            <td>
+                                {% if row["selected_model"] is defined and row["selected_model"] %}
+                                    {{ row["selected_model"] }}
+                                {% else %}
+                                    Not available
+                                {% endif %}
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+                <!-- Individual Model Predictions -->
+
+                <h3 class="model-heading">
+                    Individual Model Predictions
+                </h3>
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Model</th>
+                            <th>Predicted Marks</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>MLP Prediction</td>
+                            <td>
+                                {% if row["mlp_marks"] is defined and row["mlp_marks"] is not none %}
+                                    <strong>{{ row["mlp_marks"] }}/{{ row["max_marks"] }}</strong>
+                                {% else %}
+                                    Not available
+                                {% endif %}
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>LightGBM Prediction</td>
+                            <td>
+                                {% if row["lightgbm_marks"] is defined and row["lightgbm_marks"] is not none %}
+                                    <strong>{{ row["lightgbm_marks"] }}/{{ row["max_marks"] }}</strong>
+                                {% else %}
+                                    Not available
+                                {% endif %}
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>RAG + LLM Prediction</td>
+                            <td>
+                                {% if row["rag_marks"] is defined and row["rag_marks"] is not none %}
+                                    <strong>{{ row["rag_marks"] }}/{{ row["max_marks"] }}</strong>
+                                {% else %}
+                                    Not available
+                                {% endif %}
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+                <!-- Final Evaluation Results -->
+
+                <h3 class="section-heading">
+                    Final Evaluation Results
+                </h3>
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Evaluation Metric</th>
+                            <th>Result</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Normalized Model Prediction</td>
+                            <td>
+                                {% if row["model_prediction"] is defined and row["model_prediction"] is not none %}
+                                    {{ "%.2f"|format(row["model_prediction"]) }}
+                                {% else %}
+                                    Not available
+                                {% endif %}
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Raw Model Marks</td>
+                            <td>
+                                {% if row["ml_raw_marks"] is defined and row["ml_raw_marks"] is not none %}
+                                    {{ row["ml_raw_marks"] }}/{{ row["max_marks"] }}
+                                {% else %}
+                                    Not available
+                                {% endif %}
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>RAG Similarity</td>
+                            <td>
+                                {% if row["rag_similarity"] is defined and row["rag_similarity"] is not none %}
+                                    {{ (row["rag_similarity"] * 100)|round(2) }}%
+                                {% else %}
+                                    Not available
+                                {% endif %}
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Teacher Marks</td>
+                            <td>
+                                {% if row["teacher_marks"] is defined and row["teacher_marks"] is not none %}
+                                    {{ row["teacher_marks"] }}
+                                {% else %}
+                                    Not detected
+                                {% endif %}
+                                /{{ row["max_marks"] if row["max_marks"] is defined and row["max_marks"] is not none else 5 }}
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>AI Suggested Marks</td>
+                            <td>
+                                {% if row["ai_marks"] is defined and row["ai_marks"] is not none %}
+                                    <strong>{{ row["ai_marks"] }}</strong>
+                                {% elif row["ai_suggested_marks"] is defined and row["ai_suggested_marks"] is not none %}
+                                    <strong>{{ row["ai_suggested_marks"] }}</strong>
+                                {% else %}
+                                    Not available
+                                {% endif %}
+                                /{{ row["max_marks"] if row["max_marks"] is defined and row["max_marks"] is not none else 5 }}
+                            </td>
+                        </tr>
+
+                        <!-- UPDATED MARKS SOURCE -->
+
+                        <tr>
+                            <td>Marks Source</td>
+
+                            <td>
+
+                                <div class="final-source">
+                                    Final Source:
+                                    {% if row["marks_source"] is defined and row["marks_source"] %}
+                                        {{ row["marks_source"] }}
+                                    {% else %}
+                                        Not available
+                                    {% endif %}
+                                </div>
+
+                                <div class="model-predictions">
+
+                                    <div>
+                                        <strong>MLP:</strong>
+
+                                        {% if row["mlp_marks"] is defined and row["mlp_marks"] is not none %}
+                                            {{ row["mlp_marks"] }}/{{ row["max_marks"] }}
+                                        {% else %}
+                                            Not available
+                                        {% endif %}
+                                    </div>
+
+                                    <div>
+                                        <strong>LightGBM:</strong>
+
+                                        {% if row["lightgbm_marks"] is defined and row["lightgbm_marks"] is not none %}
+                                            {{ row["lightgbm_marks"] }}/{{ row["max_marks"] }}
+                                        {% else %}
+                                            Not available
+                                        {% endif %}
+                                    </div>
+
+                                    <div>
+                                        <strong>RAG + LLM:</strong>
+
+                                        {% if row["rag_marks"] is defined and row["rag_marks"] is not none %}
+                                            {{ row["rag_marks"] }}/{{ row["max_marks"] }}
+                                        {% else %}
+                                            Not available
+                                        {% endif %}
+                                    </div>
+
+                                </div>
+
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Marks Difference</td>
+                            <td>
+                                {% if row["difference"] is defined and row["difference"] is not none %}
+                                    {{ row["difference"] }}
+                                {% elif row["marks_difference"] is defined and row["marks_difference"] is not none %}
+                                    {{ row["marks_difference"] }}
+                                {% else %}
+                                    Not available
+                                {% endif %}
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Revaluation Decision</td>
+                            <td>
+
+                                {% if row["decision"] is defined and row["decision"] == "NO REVALUATION" %}
+
+                                    <span class="no-revaluation">
+                                        {{ row["decision"] }}
+                                    </span>
+
+                                {% elif row["decision"] is defined and row["decision"] == "REVALUATION RECOMMENDED" %}
+
+                                    <span class="revaluation">
+                                        {{ row["decision"] }}
+                                    </span>
+
+                                {% else %}
+
+                                    {{ row["decision"] if row["decision"] is defined else "Not available" }}
+
+                                {% endif %}
+
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+                <!-- RAG Evaluation -->
+
+                <h3 class="section-heading">
+                    RAG-Based LLM Evaluation
+                </h3>
+
+                <h4>Retrieved Reference Content</h4>
+
+                {% if row["retrieved_context"] is defined and row["retrieved_context"] %}
+
+                    <div class="reference-box">
+                        {{ row["retrieved_context"] }}
+                    </div>
+
+                {% else %}
+
+                    <p>Reference content not available.</p>
+
+                {% endif %}
+
+                <h4>LLM Evaluation Feedback</h4>
+
+                {% if row["rag_feedback"] is defined and row["rag_feedback"] %}
+
+                    <div class="feedback-box">
+                        {{ row["rag_feedback"] }}
+                    </div>
+
+                {% else %}
+
+                    <p>LLM feedback is not available.</p>
+
+                {% endif %}
+
+            </section>
+
+        {% endfor %}
+
+    {% else %}
+
+        <p class="result-card">
+            No evaluation result rows were supplied to this template.
+        </p>
+
+    {% endif %}
+
+    <!-- Important Note -->
+
+    <section class="result-card">
+
+        <strong>Important:</strong>
+
+        <p>
+            The MLP, LightGBM and RAG-based LLM provide evaluation
+            recommendations based on the answer key and student answer.
+            All three model predictions are displayed separately for
+            comparison. The current AI Suggested Marks follow the
+            existing marks-selection logic. The teacher must review
+            the results and make the final decision regarding student
+            marks and revaluation.
+        </p>
+
+    </section>
+
+    <!-- Navigation -->
+
+    <div class="navigation-buttons">
+
+        <a class="button" href="/">
+            Upload Again
+        </a>
+
+        <a class="button" href="{{ url_for('history') }}">
+            View History
+        </a>
+
+        <a class="button" href="{{ url_for('dashboard') }}">
+            View Dashboard
+        </a>
+
+    </div>
+
+</main>
+
+</body>
+</html>

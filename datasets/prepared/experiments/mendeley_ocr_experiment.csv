@@ -1,0 +1,5121 @@
+student_id,ocr_status,extracted_characters,detected_questions,detected_question_numbers,teacher_marks_available,ocr_text
+Student_1,Success,2711,2,"Q29, Q32",14,"= Ss 4 2S 5 Oe 2
+oO Pp
+
+S
+O ©
+
+o~
+0 PPC RP OO FO FC &
+
+2\. Supervised leovnine , iS OC machine Leorning algo vith
+whi an We gut. Lbeled dato GS input anol expect
+
+K] tolal 3
+
+9. Distinguish Letween structured and semi - Structured data.
+
+aS
+
+}
+}
+}
+i
+i
+
+_ structured data are the well organ ized data su ole Os
+csv file, excel file.
+. semi - structured data oye the data w lich are. ba If
+organized such as JSON, html file.
+Dolo pie- processing is the process for removing incom plete,
+m correct and inacwirate data anol replacing, mi Beweh
+values.
+list out anu 2 mayor ap pl rcations of data science :
+_ Financial sector
+. Trans por tation sector.
+to mment On \he pex for mance of the classi frerxs |
+a PL 3 Good classificahon . The otis tance between utter
+is large an d vo data between gu Lleys
+2 : Bad classification . There ove dala between
+aur ters. a - al
+; or Bod — cheissi Peation. The distance between | guiters
+we find out on Outlier in the, data by using Outlrer
+
+dectection technique such Os score anol TOR |
+
+Cont(nUous attributes ore dis cre tized by con vey ti na to
+—- A-4to, Ile, 20.
+
+2) bolol »
+
+SA.
+
+29.
+
+| 23.
+
+32.
+
+Comment on Model ML:
+This model doesn't love ne tie | go It needs Lettley
+
+OY ynore than One
+
+tee! ni nng ¢ dataset.
+
+rr any 2 «heen of Machine learn INQ :
+
+. Hord to find dataset to work on (dataset are
+expensive ond con tidentai].
+
+Required Lorge dala to rain m order te ger accuracy ;
+
+k in k-means algorithm is the. pre-defined cluster.
+dala normalization is required in k.NN because alley
+
+data is normal tz it fs €asy bo aive kK. point , $0 i4
+
+Reqressiov analysis 's the method wes fo analysis the.
+out py | of rea ress OV” .
+
+Name tew ny per parameter s of mani NCE leown na algo ri\hm
+arodrert descent [s.
+Radial Bass function kernel works by Usi Na morgin vector
+
+lo caleulate dist once margin poin + ane hy per plane.
+
+21 tobal 3
+
+“1M JLsboM no fromred oe
+wothd absse ti oe | SW. I90 Now owed lnasab Jabow snT — *}-
+
+510 non! som 70 terolob-printart ott, se ol ob priniori
+
+toeolob pm Niort
+
+a)
+
+: pn sios| onisooM lo 29 protlods pe should lt
+sve foto? } po gow of fszolob bei of bot |
+
+, POO Woe 199 0 x bio Nf Nnost of
+
+YS bay |. hontsb-s19 3 2] pw Hiv ap)o LMOSNY ot vi A Ag
+
+salty S2N0>5¢ VV A ON hovipoy zi not osi Lam 10"" ol oe pS
+102 ,friog M ovip of peos ci ft bosilonren 4 otob
+
+pov tst wha mw pir Hi} WvVO tor Neen
+
+oni WOO on 23500 ho rf sor ont 2} city latin VOT esas) gy
+. (VO 12097 p97 be fog tuo
+
+cutter apls ph ty wos | san ioony bo Hots nneg gyn uot smow Qs
+
+2) deso2esb iyo Tbowp @é
+
+TOs oN penny piven ye 2+roce Isnisd NOH srw ¥09 /mbod . of
+
+a? ee oe 2 ee
+
+_Srtoly ioqpn brio +n j09 Ni prey sovyo f 2b Stelios of
+
+= *
+
+etl pnectn cm
+
+& tdel |g
+"
+Student_2,Success,1633,0,,9,"
+21,
+
+Ly
+
+Th
+
+Ne Uw Nex Woy
+
+OVrctin () Pe y POLES vin, IS +he Wiany ty C len “NS Late
+
+Supeyviser lov ning 6 Pa woke he Prwchtne fy
+As Ln ie TOY 46 it -& do. |
+Por Renan gh: /\ _ we hwe CG lobe br eve Wy
+THA fe Sverre
+AUN SA oe Wince Wie Leavin by ay win i+ label.
+
+LQ are gion Crner | ¥55  [s fo Pre dict ans Jor Casln |
+thet ove DQ \lolute In He which is IK) depen Aeneg
+
+Ans Ce pen dew Ce Value OF Wwe Can Cal IF os
+
+In fut om Out puy
+
+beet, Norma li 2am ls re quired ku DCE OUS
+
+[. Fo Gar th Care Soyks  Ovt py Co, || thaw kup
+An CA Wake ph,
+
+Ant On to scale .
+
+€
+a p re Powe Dat. fp he Lore Valin Ans
+~ Datr Cleansing
+
+— Dope tyans don
+sie Data
+
+——
+
+Tron Meas Ae; Cont 15 Qn 0 pel bal Zor le A| Govigy~
+
+Ne Corveny USA fo Te che Leo
+
+Ly tle foo Lhe Um ane ln [aching lov, OW
+— lt had te Monee “the Me Cling to lea Wh
+vn. ayy
+a fo Jenn
+
+a Wo llth. uth «= ig
+
+neteeenat ON,
+
+LY Motel MA Nove ""a4 if 4 Acy fawn, Which Is
+(Ans dor the Othey Su “I, | +f bea ""y lof Goo \
+
+ifs The Testing da to Saf.
+
+te | Tw nator OPP liCath. OL IntA S Conca
+— L them [CALs flan
+
+os K odio Ba sis 4 UAC HII Kearney work by
+HAbinn the = 1oh4 Thing to SH SUPporY Gans
+Leys Maneonn “the Hood C | Su ei LAT lv, Any al¢.
+The Ai ¢ LANCE |
+
+525 |
+
+yh re Way 5
+A
+
+— yall sist | )
+avas| ~~ &| may We ms 7
+par Aww . settee oe ath a
+¢ |
+See bine yas £4 eee MN kM hai A + LD
+EMSA oe pect ttt ep yay! Lavan WA) wit :
+e eh vm s\\ | Y Ue gol kd it 2 INN
+sam A 4? \\ RN t, bt ath y41 9 \) Nv Ce"" wae | af
+| |
+wiptayP sy yo ~~
+asker a iapipes a |
+ye ce DAWA pnt) nti} ae sip al Lith > - ae
++ sinh r NG) wt nifnpe |
+SIS INS ath Fas { b \hP “| \ Lief ri en daar aoe —
+"
+Student_3,Success,1633,1,Q29,12,"4.9
+%. 4A
+3.9
+uc
+5. B
+6.9
++f
+gf
+g.€
+Ao. 1
+AA.
+
+A.
+:
+
+O DMD OO PP
+
+Lu.
+
+©
+
+A5
+AG. €
+
+A. A
+29. ©
+(AI. A
+
+YO. 9)
+
+totaly — DOG es
+
+@/
+
+G4. Su Rervise h leon NINE iS AN Aaorithm Mot We Use te Class; fy the data
+
+dAhat contains label .
+
+3 . Regression analysis is o method that we USe for search dloto
+ANA hen FXOUPINE the lata and ihentfuing the olatg.
+
+US. two major APHICAtI ons oF data scie nce -
+
+> Flobile. Bank Application
+ond Nek Hex.
+
+9,3. Vata PYe ~ EXO essing TS the PYOeess Loy Collecting the dato SOuTCe
+
+before going to ONO LY Sts,
+
+G9. Dot Data Normalization js requivead in k-NN be COuUce Dor Maliaton
+
+helo to scale all the same data for easier 12 analysis co that k_NN easy
+
+fox Class iTicotion.
+
+34-k is avenge fer oloes the Classty the dato
+
+Mean that k-means algorithe he
+
+1m k-means QN9 orithy,
+the Process based on k.
+
+3%. Nome tew hypercawmeters oY MOchine leorning algorithms is 4p,
+
+best nypertine to make alsffeven} between Classe
+
+te bose on Mink the eed to aly t
+
+the elascs¥: cation
+an
+
+29. basea og minok tho NA mode] is not yet *he best Sot ution Yet ¢s
+
+MCE Tt has
+Only -s0% ACCUVACY Khe chata set Shold tise AMothe;y
+
+Moodle f then ol
+Classification MATIX +o Ln tho best one.
+
+iS) 4
+y E lucidate Ony two Challenges of MOch
+
+ine <orning ;
+- Lin eon YeQrte SS jan
+
+- Sieintp qc Yearvess i oy
+
+Wan bala \
+
+the out:
+
+orn
+
+Ym the data we Neeh 40 len ni...
+
+!
+|
+
+| 26. Structuve d Aata ws dhe data that CONFAINS In Yow Aaned column.
+
+Semi -Strudurak oclata is the dato thet—tretrg- bike tonau
+iS age
+
+2Y. bose on mink t thouaht the be lley Was =
+
+fhe fivsh and last are Class;
+
+Cheon. ut the mF
+
+dAall 1s Not
+
+"
+Student_4,Success,2335,2,"Q25, Q26",12,",.56 14, B
+2. i WQ.C
+2. A \a. &
+Ly. psy ee
+en IS .B
+Gc ae
+1. \7-F
+Zo it. &
+gy. \\ 1D. ®
+Tt 20. Bp
+
+Answer all Question
+ZI. Soperussed Learnma 15 Yhe mache Lacarning agorsthn
+Th whidrs dotases 1s lade for Une model co Hal rt howe
+2Q, Mode Mh Seam to De over titted Vols Lhe reoron
+Urak is &0 youl) iN predic Lye lata on the dain set
+however skS So poorly p real ref What He V hovent frair
+ohteh cS Not aooa foy veal bre pred ret ron,
+QH>. Kea tersion analysrs rs Phe Process of choo STN
+ond Ted ocing Lye Feature rh) Ure cata se} so Maat rf
+
+Can TVcCrease Une ACLU A GY of Ue ML rod el, | /
+
+Ear The hallenaes ty) Machine Learning ite hb Find Lhe ele
+cot bo brain Pre model Gnd to &kKnow Which model ve hal ¥ far
+she problem hal welre Selyine
+
+25. Mayer applications ol dala SCHMce -
+
+— Healty-Care = vehi votth enovgh duty data scientist Can vse
+Marnie Oar ning) to predict Md P reve | he pal ren} From
+becca t athack OY defect ay SY rire of SOM Sexvsrovs ness, .
+also they Can US< Mech me leaming do OMe up With new core hy
+Ne Wh Ol TSeag ey
+
+_ hehif real Iyhe lla em - with machine earning Le Cam Crab,
+
+\ntelligen| machine vahith knew and soweltme thraks Irke hvma vy,
+26. Structured data rs he Ong ANiled data Hat Mostly
+recordel rn the form of Spreadsheet ) hihi bas e, COMMA S<perated
+aly e (ov), While Sevnt- Shrocore dala is «@ Somewhat © V4 OYi2e
+data Prat Shore Pre data withs the hel p » f tay Onda rh mos by
+(Ww arn \ Oy htm Form .
+EN We can Find DMM ON\ ootliey an Yr dato by entity
+habe Wine data 15 oof of Phe norm or we can Use Farmuly
+Q 1* (.sTGR + Frnd \o wer bounolury vr Qs 4 £5 LOR ror
+upper boon ry
+
+ere ere ete mee emaree mee a en
+
+129. Qaba re- Praess a 1s He method be clean Lhe data
+Binny reduce Dre Wane aT Poalyre before We Can Used 7
+r bran rnd Uke erode)
+GO Dora Aor Mal Lakt On ee Tequienred mm K-NN be case vt help
+
+lp MARTLE Gnd MINNIE Ve yalve of Me data.
+
+al. K K- meow algorithm is Ye nom ber ak clostey M4
+La the algonihm shovl§ vse |
+
+OQ. wiper parame lens ONE CL eight ) K rn K- Meayy
+
+ny myer of neighbor wal K NA.
+
+Dao.
+
+Dh. The hirsk one Ty Gesd coy Ye line has lary t ma rat V
+Gn Year ye Suppor yettors . W) ht ly Une Second ENTS ""vet
+ao ih bilweon Ye lrme we Crm der eKome date Mant psy ob
+af Pye aod: yA the Vos one Szem au oe bout Me \tne 746
+
+oe tte ee eee =e
+
+oe ete he A eae RSE rr la
+
+"
+Student_5,Success,1890,0,,11,"a4
+
+22,
+
+23,
+
+26
+
+23,
+
+Aaoien Bedavre Process 4 rs CLLAN,
+
+we. LL.
+
+Supervised Learing 4S machine lar Leaving Mat nee 18 take Labie
+
+data. Prey ore jake \avtabte ememero a5 rhe iN Pus and return as bre
+
+FAH SA
+
+ON mode M1 we Yor 89940"". accuvacy for Franny daatvdet+ lout
+, oa oA
+wrdh Festiny hat&A TH Provice @ONIY 2O'l so ar Hos mean MS Model
+- : : Valu
+in A COUT hes Por LVyaNViny om db fa cr ptesuy Ant aset TS ray Nave Nou Vat
+
+or any outker data,
+
+| cv+ OUt+COoOme O £
+Rearessiown Ana lyst Ts Me way FO ANLYS""T ne Pred
+
+resu42 godttor we Make Repres ion, &
+
+TWO Mayor APP cation of data Science
+- Face Yyecongditiow
+
+ail Lang wor @ Te ONnNA HY
+
+Structured data tS Me cote Wor have Wweh- Stvre+ur OF w ew
+
+Farmase. on Me wjher Vand phe Semi- Structured TS M4 Anta nod
+
+: ‘ ameir Formate 2yds+t on dora,
+Noe werl~SAvuct yer W'S SRW Have
+
+inother +o Fad ouglier In data: we Nave Servevat Melhods but one
+
+APPvoche So Fina outlier ts +o use cross -Vakgaatton .
+
+OVONYZE |, aoes't Nave nut Volwe and
+
+farmate women te trame tnt Nave,
+
+A /2
+
+29; WHY) dAdta NormatiZotion TS FL Gviwek Tw K-NN, Becawe en KNW TS ME Mam re
+
+xe)
+
+J
+
+ZA
+
+Leaving fe Frne Ye Neo Close Of AgFforemce Class withe Me adtence , while
+
+An 2 ’ ‘ : a
+Ya Yror mati 2atronw > Me wey io Eme Me outlus oF O or A SO Mot
+
+Ww 2 Wn
+_ K-NN Yo SUPPort Normatzabkon + Fme dhe
+
+Out Day
+~ Follow Mme Pattern or Fotow rule ank We Vere Need TO FOE ME Oud pad
+
+Yawue wh actuie Vole the Our aciule lroatwe. TS biA and lave. MHI
+
+Cow Sume a lor of Cost andl eeu V2 Sour ce.
+
+one Machine Lemrinh Orlgovitrn fs SUuPrpYet Onv7 Specat Pr Bbiex
+
+Tk we face diPforins P3ue WR KRRA bo WR andornor MGorrihr
+
+CONSiTNUGUSs AtEK hues are Aidscredeze A Hy usng Me SRP Here
+
+So tmah WR Cm hore Contineur ats ri bes .
+
+Kin K-meams Alga ri Mwy o> me wunber OF Wttre Mat We Fine
+
+me Mean Vales nw K-™M ean).
+
+e WD CF PY BP
+
+oO
+
++
+
+O os,
+
+aD
+
+*)3
+
+a]
+
+g?
+"
+Student_6,Success,1493,0,,9,"e—K—X—ee aa ee Ot eer eee SS = —— ——
+<=> ~~ —— = SN AS Lee
+- ~
+
+UL) Supeniiseel learning IS a mehod of machine — lenin oqo hon that provide
+dependence imput a well aS Comet the indepenclence output — for pweclich
+He rwsut wm a daased.it are it to lind Ye IMEAPP IAG fumclion te
+
+wap the dependl ence. variable (x) wit independence variable (iy)
+
+13 | Deda preprocessing is. the process tp make yaw deta to become
+
+a data set Hot com umelerstomel by machine .
+
+mecel to be use i the process .
+
+15 a ppii cation ot cata science
+
+- Tyomsporviation
+
+~ Fiyancial
+7 Healy,
+| Beamkin of |
+Ly Challenge ot yach iv’ ] CATE - |
+ost of the dala are Yaw iT is cli tica!? coved take Ligne = tov
+machine to lex» Select cilgovifm
+, tt is very complex to study He lange comount of data cmd bord fo
+Lo E Shuctued data is the chta ta is predetwecl i» dataset thy!
+cam be unelersiamel by Machin e.
+| Semi - stuctuved data | is the combinahOn of structune dl data and
+imstructied data which is weed to do the data prepLocessinq Prous
+to be able tor weachive to unckistind i}.
+Fine! out the putlier in the dara bY com pme all pe
+
+(We cay)
+
+Lt
+| data. ard the oullin is the abnovmal cata
+
+compoe Yo the vtey
+
+|
+
+b /x
+
+a PJ): Good classitiadion. al the data me sepmate
+
+D2: Bad classification - the qe scme clata left .
+
+p.3: Bacl classiticatoym +. Pease the spew between the boundlamy ) we
+
+| ‘Ss Smpa/l.
+20 1, iF |
+
+| yyy? .
+
+!
+
+|
+
+|
+
+|
+
+|
+
+|
+
+|
+
+|
+
+z /%
+
+XA eX wa TM DO TK &
+!
+
+373
+
+‘a
+
+A
+
+pa
+
+if
+
+%
+
+J
+
+rt Oe
+
+0
+"
+Student_7,Success,1889,0,,14,"os
+
+4
+
+\
+
+\ ‘ ‘
+
+= i
+uw C>»
+
+\ 4
+mm &
+
+49-0
+13. B
+ju_C
+is 0
+s9-P
+13.)
+
+19 A
+no. b
+
+A |
+
+Answer all ques
+
+| 24. Super vised Leaving is hos OO label — veladionsip auc cep
+. bavgey out and oud ud
+hed we EV pveclscl jon dovget of pnt onc p
+) Ly: wy"" 2 ye mov'""""7 , ol
+a : ‘4
+k quant
+’ | newt VM put ad VOY)
+
+ana cappil')
+
+has a c\ OY\ { | oor 4
+
+A mea) \ | if t eet collects ng deter ,
+ly! oS proces? Nhe i}
+cleanmny wnoclel n}
+
+| é Vv\ ent -
+
+mack VYN\
+
+a
+
+<¥) the smalley VaANGe
+
+\\y - 4 at O. SO \\, at if | can re P Y@4 end
+
+mck | CON bes Fost.
+
+roup | should choose fran o
+
+s
+
+“yr J WAous values i
+7“ c KY ns be 555 OY con |
+at Regression analy 5 cS ON MI 4
+
+24U.L myview OM ne performance ot the cla
+
+{ \ Cy) oesidier ihe hwo, 7 a I; |fle Ld close: do the variable
++ eis sre |
+but the y between the (;ne 1S goock a \
+| ILO , P VAY a €
+f © econ sum classsfrer: -f '$ vot gooc| Lecuuse f C
+has — > bhe AAD a Ihe +0 ls ne. : , dl
+}\ns SUM ela fev : the gap frow he { Wo lyne — Fe
++ THE ; ,
+
+TS goork lad lhe two live 1S -_ close te each other.
+(,
+
+= CA ee Ee em ew
+
+a ee eh re Ee ee ae —a. en et ee eh A a ls RL
+
+2/3
+
+FR NNN me Nat mk RN EEL SUT AE PET AE RATS A LO Re eh he Oe TEES LRT S OE OEM OEE UOT LG PR ER RR
+
+a7 . Commen| (OY) mode| MA.
+A model Md give 99% od ALWAYS Jor traning bil give 30% of
+oS = =
+fr CLUV ACY for testing so nd Seay the desting clalased —
+he higest percentage.
+
+ACCUVONC enought eveuthoug h framing get }
+
+su. Flucidate omy two challenges of ML.
+1 Some distance 1S nod ACU CE
+
+» Slow
+
+“T
+
+. Last out any two wiajey
+
+a Le CCICMCE.
+
+uct AYE
+
+| we en S t yuct ved AVe
+
++ Trtros
+20. Jistsmiqursh be ( Some — Shructurcel clate
+7
+ot Shyactuved haba i$ gh Lunt
+
+ractured dala 7 low level
+
++ Sewmr-S
+
+te Inte ge’.
+
+3,5. Gradrent Aescent 16 A multiple slescovd .
+
+ae N awe few hy pev para eters ™ ML
+_ Converted variable
+st check null value
+
+tram
+
+Ee
+
+. teat
+
+3/3 ——
+
+a
+"
+Student_8,Success,1279,3,"Q21, Q33, Q34",10,"2 )
+
+3)
+
+5)
+
+6 |
+7)
+
+1u)
+1S }
+
+16 |
+
+12
+
+o>
+
+nb
+
+20\| 2D
+34) le 15
+
+se Y specifica perare ty ;
+
+A. to mode | va lati ons P ard dapat
+
+21) Gupervised learnin is Use
+be tween the tar, et per nredic tian sutput An dk d input ke Eure $
+2 relations p ol p re viPY? dataset, nye Can tT predict Ne Ww
+(ud »
+
+Based or th
+
+73) Data crcrmPrce 13 used neo? an oh Mealth C Care edlustG,
+
+tn Pana
+Z sat isdica! iad (f 2* scat’t}
+
+is bance base
+
+pens FY base |
+based metho
+
+5 Or) bate $C
+
+k 5 mapa
+
+cluster7”
+classifi cat
+
+Lum A a ¢ “nto
+
+phere we brars
+ute” .
+
+the
+yalue 2 Prarrable toy be
+
+7S GQ phase
+
+2 3) Data pre - proc esi)
+anderstand PY Com
+
+fo apreac® Lhat Can be
+
+2 4)| Because WE vant to ccale the
+opm lO! ,
+33) Gradient Qescent used to ith d. poeffrcrent.
+
+39)| maw 4é pth tree, 7"" depth tree wd 00° be used fas are
+16) <tc tured data ? we cdruc tured irl CO
+Td jnelude > csv file , abe Jo dructured data’
+caygvt * structave dA need to 0 /
+| rk ractwdes 770"" Pele, xml --
+
+See ne ee em
+ne
+he ne eres a Manne
+me See eee
+—o hea
+ee es
+oe
+
+(SLED Ae eee a teees omens,
+a
+reer eve
+nee
+eed
+aera avew eee
+
+» & Pp 4
+
+14)
+
+24
+
+B
+a challen ye> of ml f
+L with huze data s¢
+work
+
+2 of 3
+
+arawri ee » }yyq,h 02 WSMNOAT 2 + aman
+
+my Lo |
++ a? A ob
+TES seud hye
+= a ——— — — — nS _—— et ~
+. S Las
+
+"
+Student_9,Success,2680,2,"Q26, Q33",15,"is sev oul G uc) AyoM .
+
+g9 |B, panryrer:
+
+i
+
+2 |, A oF de men \ioned
+
+Li, 12. Yer er
+
+5, | A, Deu How dy ee.
+| oA
+G, /\ \ ' y)
+
+One
+
+41g.
+
+i
+
+2 | A, thew chord
+
+G iC, Wy per Planes.
+lo | 13 Mean
+
+L,) BR ayeal number |
+
+2 C, Fealure Selectwn.
+
+Ade. . ())- @),
+
+4 B, Yeg re S5i0M |
+iy C, Ajme SEXES |
+IS, | & logs Stic FEAL ESSN,
+
+IG C, JaTarret ors of TAL cal gorithm .
+
+i4) A, True
+
+[3 VJ : ron — ATaganal e \e nent -
+
+Ig ae) CPAEN)
+Zp, 0-3: C, Morgm Poms.
+:
+|
+2), Supervised learning 7s fio Machine learning dhat
+drags Model ph laleled cloda, dhod the correc autpet
+ore Knorn, \\e vy Ao pre dic4 1 \e New oud oud st dolatid.
+Ay 4 dvAwA Seew Le Fore, EKam ple - hn eat SeqgVessan, Dicsie"") dyee
+| dhay A
+KNN, SVT).
+~c amt dekh raw Aata.
+93,\ Dota e-Pyecessing iSthe prace?s of toking
+Jyanfort do Forrod deda, thot Cov be under stand |
+
+| Gin? Oaly veh hy Com iu jer-
+
+Page (2) / Cu)
+
+29, +he Acta rosmahrolion 7S required im KNN because it neod
+©} Can vepresent WiWhIW Srraller Tange,
+
+\s SC Calin dala ant
+
+OY Ma Y Sd dure -
+Z| Hud \rey 7$ A\e AatE dha abnor | trom othe dr
+
+wd or) by. Use Tre ;abrord of Cocke.
+
+| data. Wwe Cay x
+| cw 1S) «BON gjo4
+!
+|
+
+vale
+96) Jno Masel apps Cation of hota Science.
+| _ eiNance -
+; _ eolh cove;
+34, in Kemeon dlgordhm is yepresend -Varteble of puimber-
+
+tv drat a4 cow be SX Pte SS Prom } Fo Jo.
+|
+
+23, | egress 0) analy ‘Vie | the ‘Pio Ce $s between AW O odds olde.
+
+he Con pred ict fhe arnothey one TF We Know ohe-
+
+cy | “The \n ode | ™} Are . good ste oud pu Far accur addy Cin Ce.
+
+, cost *
+| dhe Training | ced are move ACCT He than Test g got a Sep.
+
+Jo Challaan ge sf— Machine leprni ng
+
+acdute .
+
+ZL |
+Aye adedased are vet yell Sch
+
+| chs Aw 4 Lyon Ahe Specific goal.
+
+()aGe (>) /Cu)
+
+PsdTN garth bedweer tre derms: chucdure and Semi > Ctyuctare Adle,
+
+isake high level dota, 4 hod is wee
+| cada, thot +he Nat a C4qlt .
+
+26) >
+_Sdyu c jure a dada
+
+pre pare .
+
+~c the low le Ve
+
+.
+Zz
+
+cdyuciure =
+g Value, ancl Viok Nell PFE PN & A
+
+¢Credjred be cauce id as
+
+| _ Semin
+Kon & ny 5 $i""
+
+39 4 he Con dinue oldyi bute core Aj
+
+Va sed of oho a cde Val.
+
+a ejers oF mache learnir 4 aly ih,
+
+42, hy Ney (Poxon
+
+je Vel: Hy Per 98 ayner}ey -
+
+_ lor
+_ wed
+
+2 high \eVve) ny Pex = am PAG a
+33. [gxoden} AeSscent 15 dine dhe
+
+7 Wy \eNel ny (er par ayy ater
+hata got errs Whi Ie - pre CeSsing .
+
+i TAS Ce ty\e ool 4 Can ch mre Frere Ce. 4 he bee chad a
+
+ZL, | Comemen} on per Pormance o€ classy Frers.
+— geysd The boundary are Near fre lene so TAS not @ good
+Tey rot ™ ay Ce.
+_ Second \ he bo wn HA OVy uve Ww the Wne Co Td4°s cals Wot
+On ood per Cow Ance-
+
+_ Jyavd t\.e Gorndoary ave F ary From [ine So is a gro \
+
+ee oer eee
+———ee
+Ser ee
+_——_—
+
+"
+Student_10,Success,1963,1,Q29,9,"So\ ukiore
+
+perpen quewnerraremmernmamnre Ho ere
+
+(4)
+
+“ol.
+
+a>.
+
+LS .
+
+2G.
+
+loom moult Creature)
+
+Supervised Learning is type of machine learns ng bret.
+detasel predicr ey. Loble Uari alse . Th used to
+
+inte Oubput ( Tader ) Vanalole .
+Pregvession anelysrS ""US Glartashic melkhed Wh est
+
+model Pelationship helween dependent Variable
+and indepen Ade wt Veriable Tn data Science ,
+
+(pw Use rearession anelysis +o preaict Ihe numberical
+of Yelue best on Mreare Variable .
+
+Two major applications of data Science
+
+_ Vosprralsties
+
+_ Rancolture
+
+a
+
+Dioting wish helween the berms -
+
+Skructured = Adobe | Semi- Structured dodo
+
+Fall of OLQeMt Lat ion - Or ao miTcakion Form at
+Such of HATHLE, XML, JSON
+
+for mek
+
+™ Compiter Can veod and - Compcter Con vead @S Use
+on cr\y Sk - ThE, KML, J5or
+
+_ We need to do Bed co ~ Weed Yo do Pre -procless""""4
+PHOCLESSING | _ Belore amolyst need to ad
+~Can take deta ond pre- proccess of dota.
+Cmnalyst a. Teena
+
+_ Format in Reki onal pe an re
+
+Cebabese .
+
+DA.
+
+2.
+
+A 1% numberical of chuster. .
+
+Two Challenges of Machine learmnbng :
+
+~Supervise learning , UW'S predict on lable ef Vartable
+to Frnd out the tnPU4 ot feature awd Out pet Oy
+targed
+
+wh Clustering 7 Clustering AS part ot UnNSUp eruised
+Learning , that ih lecwn as Sub-group of Variable
+be Like the K-means elgorithy |
+
+(3)
+
+44..| Mow Wwe Poms on vee different sul Classi fives
+
+by Fig-& , Fig-B and Fig. ©
+
+_ Fig). A . Tk Close +0 deta cluder , We Can a tt fio
+tks Net ood .
+
+~ Fig. B ~ Ihe date Clus ker St ayy Inside linear boundavies,
+\\o aod |
+
+_ Fig.c - The data Clus ber bay Ly ow Linecw bound cies,
+Good -
+
+= Fig. belle, thar Fig-R and Fi9-D.
+
+2¢ | Data pre-processing 16 tramtorming Aata from raw deta
+nto data that elfeciancy or Structure deta .
+
+doto
+29: (de need Normalization . requiveda
+classilicaton ko identi fy Mas.
+
++ ab. Vida ech of ort ab le
+
+in k-MN because
+
+K- neewest neighbor is use
+dora Set - WN Can pounced
+belw een £WO0 Or. more C\us evs .
+"
+Student_11,Success,3275,3,"Q29, Q31, Q34",15,"Oo .) BD Bw
+
+13
+14
+{s.
+ES
+
+oe
+
+\4.
+
+4 of &
+
+Danae.
+
+94. Super vided Le arn YS) 1S om ty pe ot machin &
+Learn mr thoc Our. Usecl to troan Crirol predict
+
+L data thed ave labelec .
+
+272. Medel MA Fs not & good m ed el ole spit 2 bemo
+able to get a 39% aeturanty for tram clotasel
+tt still fale ot the Jest ma Geta set. hes
+oteuy do Cevtum lan Sms :
+
+-Lack of Decaset
+_ Bad feecure Selection
+
+COUN
+
+No Feechuv oO Engine enm o ,
+2S. 2 tes hate ppl tcatmon 5s cf data Sci ence :
+o> Heart -Ferluve Pre drocdi om
+ae Classi tym 9 of Tumor ‘'S Dormont or
+
+93: | To thud the outlier m the Dotn we Coulal
+perform a standard deviation by aii The
+Menn as a middle poin+ to determmag
+
+which data cs fu thest , the Let Pur throst
+are the outliers,
+
+2%. | Deda pre - Precessm ag ts a Steg 2 wh tHe
+dota . Sci e@nce life ar ses | cle - Dur ey Thess SH coge
+
+to feed it to The modal fy
+
+™ order
+th tram m9
+ond cael = en Stouge , W2 perforn, |
+a howd | ang miss value
+
+i Outlter Detecton
+
+— Feature Sel ect Ton
+
+_ Peedura Engin eer —
+9-05
+29. | Dota ner maltzaqtion is re ques mi RAW,
+because we need to Awrde Wha cloto Set mto
+class oy qroup Thed has San il Oy propesty.
+(Nis Will allow the k-NN Model to Pre cisely
+tram cos th het l\elbcleadl cedex cunol WaWer bl at.
+better peedtctren .
+
+Gute NS cee OS
+
+SSE —
+
+31. IK mm K- mecns Cleo r rthmes Treters to +h ra
+num Lor at. alu st Crs THhoit toe egtll use fo
+A sda dhe dates et mto WwW hen Bo it ena The
+medal . r
+
+39 1B Pew hy ‘ed oe — ters of ML Projo rith m % *
+-— f\ ~estmectors -
+— PYYVYCOM
+_ mM eclra
+
+v\ exgh bo S
+
+K - number of clusters
+
+er ‘he OM ‘le oJ Set y OTTO
+
+Au. Comment on the Pertiorm ance of the Classitro.
+_ Classifjer | . tThrs, ts -& good class ifsor ta ees
+there cw? Io mrs “chnasifre at TOK
+ond —a}—re-mgoyps=—o ,able fo Sey
+Separate the data Prepers Ouncl
+Imeay boundayses
+
+“
+
+34.) '. Classifier 2: thm os se ne o Sood class; Lor.
+There Seems To be 2 aig fervent
+types of deta wrthm the | meoy
+bound cure s Gap . bot—+t De apit 2
+having a deeent yop lene he , 1+
+Strils mrs —- class HY clate Preper ly ,
+
+Clessitier 3: this rs an Ok classrPeo,
+Even though there are no aass
+mis- class 7f rcection tur the dode,
+thes classct Tey — CU rothe Sigh
+
+J Op between to Loh Ce houndeurres
+
+1>.| Re Gression Ana Ly ofS Ps The enone to rm op lig
+relat ship hot WRENN vorrable % swt.
+
+volhie .
+
+a ee | ae - —
+Co > Cc wT tet problem r €V2n Cort
+the bast ML Plaori thems w7th bad clea the.
+
+Out pud Cooudd also he. hed ‘
+
+=.
+
+Oa mo S of” L
+
+eS er eS
+
+_ Uncertarmties. Despite how pi Ae h deta +e
+trom te mafel, this still cout not
+deterrmnme the per formounce | Smee uncertambres
+yy CON Tt Prey effect its per fo T™MmMCONCE ,
+
+o¢ | Structured Data | Semi - Structured “Decker
+
+_ Are on tabular firmet - Net m tebular fom, -
+\ + 25 4
+
+- Hos all Veatur Thec - Has Pasture, cht mry ed
+
+bet led >. 4p Com clusTen |
+
+_ formal of Excel, cou [~ Formed af image, urdeo,
+
+20 . Contmurous At Toute Ss are ol TScretire eo DY
+colculatma the mean of He Atis bats Otro
+OMe aw other.
+
+33-| Gracdrend Descout the clervatve volue of
+He ce pendect veurreble j wher e rt ster, the
+Pavol ourk put of vans Codceclatrayn Vor, SM.
+
+S- | Radiol Bess Function Kemel cook m SYM by
+
+PEEP, Cmcdl Com [oCur ihe the Prstenrce of” Thar
+dade Down
+
+Oc av b& aL {-
+"
+Student_12,Success,1927,2,"Q30, Q32",14,"SQDaavyvtA Ay eAAM VA QO AyYHaecvivacae
+
+dQaduuuweaw s
+
+teen)
+
+—A
+=
+
+ot
+
+<=>
+
+oy)
+
+oo
+
+ay
+
+———————
+
+Ww seeo Q
+
+Page ot of OW
+
+Section &
+
+99, |dhere ave tuo ways do final om oullier:
+_ Bor Flot
+
+Ol} fe in A-means algorithm is the number ef partition a, ee
+deyithod out data info.
+
+aH, _ For Me fxs classification , 18 the best Pex dor mance $(Qce ihe
+distonce beleen two te is dar ancl herr is ve lato
+for sewndk ond hirck classificatrm 35 not veal y goo —
+the lines ve near do Carch sthex’ — 4 their ONE points iy
+belween the lye.
+
+3S. Radial Basis Lonetton lennel wi \ dort) Me Ai Men Sicy\ of. Me
+eata inte higher dimension the polynomial.
+
+gi, Superviseck learning is a machme (earning aloet ‘Hye thad
+Fake the label -seout dod 8g Mmptt anck train the hada enol
+
+a5.) Two majer applications ot dota setence :
+| = House Price precectton
+
+foge 02 of OY
+
+cS, Vata Nesrnalizatio is requirec! mn K-nv beause some data
+Pont x too big ancl Nard bo hanclle there bre. be ned fo
+
+make our data mto a sinaller brea laalt
+
+21 A KVITETY atapr = ; a rtotthestina—peoble
+32. few hyPperfaramelor ¢ of Machine learning algosithm:
+a N_estimater
+|} — RMSE
+
+— R2-S OWE
+Regression analysis AS Nhe PFO CESS of omaly 2iNg He
+numerical data,
+
+Two tallenges of Machine fear ning *
+
+_ Medel nok OAUTH
+silica: prochction dine to dato not cleanse
+
+2b. chruchamed anc sem. shruclure date:
+
+| ghudaredl 18 atuell cede sand Place tm at dable
+| bc ynat. EX! ROBRS > spreak sheet . rere
+ einsii Stbesibne dale. ea eel deine Ayes
+
+a babulay forma}. Ex: ¥AL, HTML -
+1S dhe Pao cess od Cleoming dola anol
+
+QO. | Dako Pye- processing | ‘i |
+male Ne dalaset cad to USe by maonNne earning ,
+
+Page os of Oly
+
+30.
+
+— on moclel M4
+Noe Ms ges '
+QAqe acon
+DO © fo ACOLLY ayy — wih the d yain
+sens el on deat eee whe ning dalasel ond
+rch can be oul
+
+th on Le
+| 2E2 by dein oy the clot a
+
+Lransdasmat on
+
+ot uN selperrvisect
+CAN SY)
+a
+
+Arcking Ane data,
+
+Page oy of Oy
+"
+Student_13,Success,578,0,,15,"g At ). Hammi Vistante
+4.\C). Poth AWE
+
+5.|B). Random Fore yt
+
+S|) A) Wyte
+
++. | AD Aly
+
+4.\O). Peirts
+lo.\ 2). Hean
+if D. a real nur Ber
+
+i2-.| Chi feature selection
+
+2. | Bi. —,s
+
+[L¢.| C). ime seriec
+
+ie.) C). Paro meyers 4 The. ML algorrthon (mode variable)
+ft] 5). False |
+
+8.| O). Along diagonal
+q.| B). TP/ (TP + FP)
+
+Lo.) B) Stpporl vectors
+I/4
+
+forre latin and relatimship among yor‘ afple
+| ant it will be able fo preafc4t Wee sapere
+
+tor the new input booed on what Te Vine
+learned and tyoin Prom previouse dlasedsef-
+
+| A Herr rewon “it mai aht be haw some
+
+Z/E
+
+
+
+
+"
+Student_14,Success,2944,3,"Q21, Q23, Q27",14,"Seckton 2+ Mullrple Chorce Guahons:
+
+4 ¢ ul. B
+| 2). @D sa}
+i —_
+¢
+
+slp qul. ¢
+7 a 1s] D
+i] C 14h A
+19) ¢.
+i 4 B®
+lof, 2/6 6.
+
+Section @ ‘
+ita mati in
+a machine learnine model that
+
+21). Cupesuise od Learning 1S
+teed VAG labeled data doy i]
+
+Lge rain compurer § ber (by
+hte lo \earn yng ,
+
+25 Ligt ut any + wo ma jor seam sai dota sci @ce ;
+A Hedecol sector: Heart diecast dete Aron analysis.
+
+0/0
+
+Sechond (conttrve \
+
+vin \Qmean $ al goat represent number of
+Clus\ers ,
++ Preduret: Classrtrer d: the mode’ class T#¥es
+well by spilting the + wo class wt Eh enough ony
+betwe Cn eath c lass |
++ Classitier 2: dhe moctel SUM mooe|. elostie ef
+lhe Cate poorly where. Tt hes eeve re clata points
+rn between the parallel [7nes ( classifier ) snes |
+
+~Clani trey Ss Mee SVN mode ¢ lascsties the
+
+\nases but the enlernst
+
+CiOAA rto two c
+fre eoreollel [ines ave stil
+
+dstawe between
+CMa] .
+-| Dera prs processing Ars jhe proces s tO py€pare
+| Oota belor Tf get S into the ana lysis canal prachellin,
+wen hire could mean lhe data 7s Avased
+andleasts to rubbish moclel. Data pre processing
+ricludes =: Dota pro {clo p cleansing, Lyansformgtr an )
+
+yveduchon , eet ya chon fou) normolizet{o M,
+
+D/®
+
+2).| Model Mi has %9°% qecwracy tor botany datasel
+anc) 20% accureyy dor festing dotaced
+He Comment. Necleh MAL etl needs Lay do mort
+OPH MA2cATON by changmy some o€ pendant —T
+mere, comme
+23) Reg yes ON anolysis
+
+rS @G technique be ident tly
+
+bebween features and fo
+
+| the Lhe relotronship
+Jue pred rcHvo
+
+Output the Conte MOUS UA
+
+%) + Structure deta: ave coda with proper hog
+comes with propey rows & colunm (table tormot |
+t—S-epa}—s} Ge: dotabase dota > excel tormet > Csv.
+
++ Sem} socrured dota. arss Onto ty pe thot shracture
+""h VYartrOovs toy mat such o4 KML: JSON ; ais See
+
+27), . We can 4nd oot an Out re mM the. D ota by
+
+Se oon, Letween cota
+» Col@u latre ing Jretances fomthe ber
+
+Pots
+
++ Cort rN technique
+
+Pont normal zahwn 7s reauired in R-NN because -~NN ot
+
+, J / 1S Q Classi ti codtn a |QOCT Hy thet peed te group|
+| COVE 4 Ori See) ol} aba when cata rs larye {+ leads be b-NNJ
+| te provid e ize. actunete Class and 7+ comsume more
+
+—ne to COMPUTE the ofstances,
+
+or O/®
+
+
+| E| ucidod € omy \ wo Chokes ¢ ot Nea Hine Leay ning ’
+53 Doda =~ proce ss ing : Iola must be clean and
+properly segregote the contend. I¢ the dete
+model 756 ted with rubbrsh date it will oso
+precout put vubbsh |
+Iron: >dent ty Ra the velotions hip®
+
++ Features gelec
+between dependant ond depediom! Vayr
+would optrmizly atteck othe perdorman oe
+mode]
+
+”).| The continous aitvibutes are dis crepized by using
+
+| dhe regression methods dev rstance: Linear Regressi?
+
+44). J-ent Cescert 1S Gyr algerstl |
+) Gra? Pas J escent IS machine learning
+
+perise
+
+: O° eohnrgue mst hFCh re to towel — a
+
+Lot yeen—pareal—chetd-cotas predc ay retachionr stip
+het cota predicley cbto, .
+
+Hyper parameters ot machine |ta ety
+4 Accuracy
+& ‘Con {uation mot
+
++ tyvaluatray
+
+(Op
+"
+Student_15,Success,2288,1,Q34,15,"anvYVYvr &
+
+es & 2"":
+
+WY (2
+
+By nguse (2)
+
+vo
+ah Supexv i seal Learn : wy Mode colakons\sp and deporte cre
+
+botpeen Ae taxge! predict of output value and the Seature tnpw
+new dota such the predret of output yalwe ease on Ye velalronship
+ay. the *we challenoe? of = Madmine learn
+_ supervise
+
+_ unsuper vised
+
+34. Tor Lsnaw oundares aonied ed \hree A oxent svM — classi}: oxy
+
+GS Shown below, The dors _ Eis good Crowe 7 Meath
+
+(o(re+
+
+tt  deuiee the fata  Cleor and tne 7° sot dato 2 group
+
+, \L-vrat 7 oto nar mal
+2 Regresston analysis ac tho assumptions of iv ty
+|
+“ yp dVED! OF
+arol wake t+ process with Simp |e ogress 1°, adite “E .
+_. golynameoc regress ** on
+
+accuracy Sox trating. Aata set
+29 B modol M, aves IOP ot
+
+hat ose ‘ Vor ‘ o |
+and “ dWes 307, St alCuracy for Jesdin Hire wo
+
+M. mean we reed to trocning @gnachine Krst peter 4 ask a iy
+
+Cramyle ~ we hove eye Rolo ond wor «A \o Sodcc4 the Co\or
+
+and the coloy that we hage are Vhvees Such AF ved , yellor, blue
+
+TCO ols
+a\\ Col oY and her AnKe T+ hes toot +5 Know. i+ fam Krow all de Colok
+Abs
+oY rot. we do \kKe Ae make th + ust CoS and make Ahem to
+
+Creck Ory nmmstack |
+
+QS. The + wo Mayor ap plt catrom: OY i SCrev) ce
+: 3+ have Awe ty %o dlescrete anod Continuous
+
+- iF hove fevo Jyfes Serres | and or dt na
+
+= Quart yo ‘Vue data
+
+Onoalrtative dato
+ae. Structured data MONA SomT - shu chure A date
+
+~ structure A data >
+
+Ato. Combination pet weer Super VISE
+
+_ ceméeé— oivuc Lured data
+
+awd yn snp eavere ate work wi
+aw oh larg & amen” od LAv\ gu per Vir € Value 7
+
+ox mH he dota “S Wwe ne
+T) and
+
+ant  anck Combine 7 =
+
+Doin t Set neor the oullrex Pp?
+cot oF aot That not
+
+ands | cot Sand the f
+
+anes
+ay The greek
+
+Data Ye- propor sind cs The dats thot can mate
+
+2S-
+
+taka oho ek clean ;
+wD tog are Ars cv hired Ahe Variable: ot
+YY. DU
+
+20, Cont muoy® att
+
+Ahe euput anda Input falue ;
+ak2at7on —'S fequire a tT” k_ NIV HpeCAauns y+
+
+RO, . dato norm
+
+vse Ln Rind Cale gor ca \ varzalles Value ?
+
+Oi, Kk sn kKomeans al gore th wn 75 Used +o Oluladse n sive tiie
+oy +
+
+9
+
+69 The flame fow hyper Pavam efor s of = mact; “ne learning “on thn
+
+t,
+
+1S Su po rt Vector ymackrtne Csym)
+
+Gtadven Jescen4 VS SMe a|oyort Fh wo leat ove ned 4e
+
+dnok outpot of Tegressron .
+
+y (7)
+25 BW Radial basis Function kopne| work oh SV
+
+
+"
+Student_16,Success,461,0,,8,"Ve VEC AeaeeS@eueGu BNE U
+QA QAO QGH OD QAHHODB @ @OHOHG ©
+
+gi) Syervised Ceacntng [5 the process of epsewt ron Lablod Yoda. Data
+thot all rrto the same Calespty |
+
+dlassset scone not fo meet the expectation, The aucuracy w <0 fo.
+
+.
+
+cng tho gap bot Veen Lonny datasot and testing Aotosor 15 hee
+
+p- (SON or XML.
+
+of
+H | We can 4d on Outlier mn the data by the dlr€Ocront cate Hy that dota.
+the dota teat xa rnto another Core GY from tho other OF hag Ac Hoten
+"
+Student_17,Success,302,0,,15,"Se SS
+
+uM
+
+Super vied (ain 15 One of Machine Leaving Lech nigie thet lef fhe
+made | tXain Lvith [abel Data.
+
+15)| th Major — Application a dala Science: Prick “out pul
+= sal f- Avivivw CHY -
+- Stork pyice prediction
+
+LC;| StvudawA dala - xx 4 well Oral dala Suh os CSV file
+
+. ¥
+4p here
+
+
+2 nt |
+
+af r
+"
+Student_18,Success,176,1,Q22,4,"We can use outlier cele On,
+
+22), Geta normalization is require4n k-NWN becas us 2 ts
+Procecs of preparot® 14 dich help Onpemize the Abheatt
+founderct® dota inte Worm scake .
+
+"
+Student_19,Success,590,0,,3,"Pnswer
+
+QM »
+
+AGQW ©
+asl > => CO
+
+@) ©
+Do
+
+(S) Dd
+
+> wv)
+
+QOD@OQL @OODOOHO
+
+5 Pecouge. yn K-WW Delo comnot ormalZ
+
+oh. ‘3 Lexi date Anig +50 challeng e% of Wacinee Lene cone
+
+— &
+
+> i (Naleng és ot Nachinee Learning
+
+ate Naat PY non
+2. Chit Chall ende ot Machynee Leos ial sas ficault fo umdorsarad
+
+a\\ the gor Tne. Oo SOM aaoriticen of the angers thew ON AWIO
+
+> mani lex :
+
+€ ‘oy vvsett Like k- mean.
+
+iS Wonk to used python code and.
+
+aS. List Gut any KO39 Major applications o¢ dato. sc jence]
+~. Chat boavd ~ Doro vegly AL.
+ray
+
+~ Fac xecomend .
+
+ame ; Kony Sovaniki Ty
+VQ: (0901025
+
+"
+Student_20,Success,2050,4,"Q23, Q24, Q26, Q29",10,"A SPraprnAarvyven ¥
+
+= *
+es Vr
+
+D
+L
+Ib .B
+»
+(>. True
+1g. A
+19 2
+20<¢
+24. Supervised learning is the process or a Wey of a machine learning algeri thm to lavn trom
+Labeled input or labeled data.
+
+T- To find out Vhe outlior in data we can used MWe following: Visuaizahen method, Statist cal
+method and machine learning methed-
+
+34, k in k-means aloonthm is the number of parhhons Vhot you input. Ex: k=} meaning
+¥ porbtons - :
+26 .- Predicting clients nsk of deaVh mw nsttrance Company , studying Crowd control .
+
+
+29. Data normalizahan is required in k-NW beause:
+
+- Daty need 4 nivipalisation to scale data points inko the same scale
+
+- Affor normalization, when data points ome en Whe same scale k- WW will
+be able fo group similior features of data points into target clags.
+
+23. Regrasion analysis is the prowss of mapping relation chip of variables in a dataset:
+24. Eludicale two challen yes of Machine Learning;
+
+- RAecurate Accuracy of pre dictions
+_ Not conby dent ov"" mak’ ng predictions (tog - lass)
+
+7 6. Bishnguish between Struct wred and Semi-Syuctured data.
+
+Structured Data is tke ordivel data. Th ic sorted and ardor in Seqnonce.
+— Semi Structuped Jato is tke omina\ data. T+ ys im any Order .
+
+DF. Hata pre-processing is Ww procods of cleaning data bofire 14 is given fo « model.
+Pre- processinny includes Fiveliny null value. find missimy valug, emery redundant
+on unnecessary doin from dalacet.
+
+39. Ky pov pora meters oF machine learn ny alg ri Wh ms :
+
+_ k- nn, Lnew regression, Loi stic regression, k- clustaying Supporhed Vector Machine.
+
+7A. Gmment on he por torman ce of class) fers:
+
+Fist SYM: Mediocre accuracy andl precisisin. Bad recall- Able to seperate data points into
+two classes with #m okay confrdence. (Low - loss)
+
+Second SVM: Rod accuracy ""A precision. Termble yecall. Wot able fw seperate Auta pols into
+two classed. Bad F-4 sconed amd Yo confidence.
+
+Third SUM: Good precision and accuracy. Able te com pletely differentiate data points into
+
+two classes with its lyper plamg. It shoul hama a goed FI score ol
+"
+Student_21,Success,1630,0,,10,"—L
+
+oOo UW &
+
+a |
+
+|
+ha ot
+
+a '
+rr Pw Cf oS
+
+|
+WwW
+a
+
+saat
+
+‘=
+
+Os
+
+—)
+
+—
+
+|
+ro PSP ? PB CO
+
+=) PR
+
+— D
+
+at.
+
+Lb.
+
+Dy a
+
+£4,
+
+3].
+
+S uper viced Learning is a type of machine mie
+
+that using Label data 10 predict the outpuf.
+
++ See Civach red Dake rs a data thal a machine
+Con ear sily Understand . Mos ty ts in a spread chee f
+form.
+
+# Lem; - stuctured dada if Oo dad c the a machine
+and h Umer Can bodh Understand 4 Mostly it's iy
+
+XN , WINE form |
+
+1 h or der to tind AY) . Out lier in . the dato
+L/e@ nee to ced O a of dada , SO if aWy ola ty
+
+i Out [rev
+
+Da ta Dre “p rocessin *¢ a method which ta helt
+data and trans dorm Ff in ¥O OA meann ful da to
+
+So thad maChine Can understand. and anal yre.
+
+Data nom al7204u%, is Veyuried eV) k-Nryv Secous,
+
+bp nten to 6c le hUge dada Co that ct Can -
+
+p Te Sen ted ivy) a smalley hee
+
+kK in k~meoy alg ori thm repte Semt the puabey Num hey
+
+of clusters or Sub groups.
+
+
+3 Y, OF in the Firs graph °
+t good lacsr} reation
+& good drsotance boftiyeen the lines
+G). Tp the Second graph ;
+£ bad Class) Fy cad 10n
+4 good ol tr teh og betweer the lines
+6), Th the thiyd a rep h
+of good classi Jpcatioy
+s bad distance between the lines
+
+Ly) , Mode | Mi Jive on ly | 30% accuracy for festrn
+datset , Ils a —_ low cabintcace le tit « bad
+_ mode J
+
+as 5 el MQ | Ov sj cation s of data SCIOM Ce -
+
++ predict the stock p¥1 Ce
++ health check e $y 1 em
+
+-F Pevnllann 8 of Machine +
+
+£ tp hgcting the dataset thad ave correct
+
+f Datu pre a
+
+gk. Regression ana [ysis Fa. 70 method to eval voit e
+the pertorman ce GL metrics Such GS : R- Squared,
+
+mean absolute error and roof mean Pvare error.
+
+|
+
+©
+
+"
+Student_22,Success,2303,0,,10,"Answers
+
+Saeanme
+
+Se Oo & OD) £ S CTA AF DH JO 0 OA jy vd Ge aw YV
+
+S66SG 5H GH OOH OHOSHHHO®
+
+,,) Ldentity tho pertorman ce ot classifrers.
+
+4 The firs4 piciure
+Ti's the good Classtfrers because the \imear boundarres
+are separate ‘he data mito 2 part s and wrth dhe wel
+Space belween and don Face. any chatlenges w hile
+So pararieng the data.
+
++ Ihe g seaond picture
+
+T's not really ood Classifreys because there's O fee
+
+Challenges mit out Poy Thespace 15 hood WwW hrch
+oF really close to each other.
+
+7S tts
+
++ lhe third preclure
+
+the both |rmears rs too close to each ether and m Sut
+we don't recomment to have smaller Space between each
+other |e thrs even #4 odoecn'} have Om Challenges, but
+H's not dhe qood Clas sifrey among jhe 3 .
+
+® Superut sed Lear ning 5 the Lupe of algorrthm which 5
+
+we feed the to tram Ye dadasd sn order to dy the
+prediction. of the wa labeled.
+
+(3) In (UM wh we requirecl he dala normalzed ron because
+m KM we don} need to tram the dataset because ts @
+
+lazy learner ,s0 ‘they 5ust predict the data +e—tree tmd
+ULI the \C ve neighbor vale.
+
+)
+
+
+(3). K vel k-means algoxstlrm 1D the num ber of clusters Thos
+we wont to haveguhile we clusterm g Whe data
+
+&) Nhe. cComIMUOUs attybutes Ore discrebrzed, by
+ly ot vs mUMerable yetee value
+
+lL, countable
+ly cand diwide mto subdivision into small preces.
+
+@) We can find the outler sr the Deda by check mg that
+thoes dota’ cave m de SaMe group et—t or not
+
+(26) Disdmg ursh between the terms: edructured and Semr—Structure¢
+
+date
+structured doa SOM struclur ed dota
+
+iat | 0 analyze — combinatation of structured wna
+— easy io —wnder stond Me un Sl ruclured).
+
+Structure = not mM ordey
+
+~ hard to Rhy ana lire ol.
+
+Smee. r aves ts ° fo of ee ay oy Trameng dod a—cerl
+
+and it Hives 30% of accuracy oy testmg dat ase}
+
+which mean that ths model MI seed 1s superursed learnmg
+and Tt takes more +b times and cost on Treg TAM nm q
+PYOCe Ss and tos4 ie, ;
+
+6)
+
+@8).
+
+SS errr ee
+Any
+G5) - Lisi oul “two Mayor applicodions of data scence
+
+~ Healthcare
+
+eee
+
+ide a ciliicieisincttinichiclertts 2pouttchyas AT (AR |
+62) Wome few hype payamerters of fachme learn mo algowthm,
+
+——
+
+Ls Teqgresston
+iy eke emenns clusterme
+
+Ly Clagst trcottn
+
+(93). heqression analysts 1S the technrque that we use to
+predict the output of dhe varrable. |
+
+"
+Student_23,Success,2584,2,"Q27, Q34",12,"1
+
+Se Ee eee. ee
+
+» raed
+T=
+
+h 4 -
+ef
+i
+\o.
+
+.&-
+
+ail
+ae
+PO so = YQ WW go - -*- Pee n
+
+NY.
+
+19 D
+
+1/u
+
+19
+10. ®
+
+J). Supewmsea Learning LS & Process Provamg ‘he “Lupat aa tq
+as well AS dhe Correcd Output data to the Trang Aala set
+
+MW Machwe Learmmg Model .
+
+! Use
+23 « Megression AWA lysis LY A wadhm @& leamng Techwique ¢
+
+to predict Ine clescred Value tm the oladaset . {1.014 “| spoam wospar.
+
+PU .Two Challeng o¢ Mache learnmg, -
+— \davok fo Collecting Ane Aate Sed and tase dne Aa toa Lo Ao the
+Vrocessmg_ anal MaK @ Ine da to C leon a> Challeng ¢ 40 Ynonage
+
+the daiased tm Mnachme leovma process .
+— Conit give dhe 100 +I. Correc! Ou put Onc Wave a Ord Liem 40
+Avalyze te putpud.
+9G. lsd oud any AWo Mayor APPLIGtioOn 0+ data Sdence
+, Heald Cor System.
+— realthcave ope (ica tion
+
+- Finance Appl Cation . Wee i ne Finance sy stem |
+Jerms: Stvucture ada Ang
+
+- help de Analyze ue
+
+q6- Dishnguish bedween the
+Coms- Sdvactuve Aata
+
++ stynctuve dala: data win & n
+anol easy ta underclonal
+
+4 domi- Stunctuve datas data with Some degrees oF
+OYGANI Lalo!
+
+igh degrees of OYGQNI Tatinn
+
+ZY
+
+34. K a K-means algoninms mean Me Number ot clustey
+
+| TE \d=-2,TL Mean Nave 7% clusder 3s \k=3 Tdmeayn T+ has
+
+3 Cluster ond $0,0n,
+99. Dara wormnalt zation Ts Yequuved “Mn K-NN be use TM
+
+Aala wormalilatiwn Nee K-NN algonmhw lo do ae
+Dyotess TM Data Wormeati tation ANA Th help Gado WormorliLehon
+
+lo wale the alata easy lo do sve pvoless.
+
+99. Data Qre-prolessing 25 A Qvecess We are Collecd ng the
+
+data » pve pave Anta inthe datased , prefave the dataset
+
+for tue data Avon mndg, Tr Machine learnmg algo ridums.
+27. Nowe sew My ver RAYA esens 9 MOaCWM e. leavnmg alaondnyn
+
+~ rrearess Neighbor
+— Nowe Baye
+
+—_ KNN
+— tmwear vegressioM
+
+_ aupport Veltor machine
+
+— Nworal Ned works
+— \- mean CLUStel ng
+
+(sym)
+
+— \ssociadion Rules
+— Q- Leanwg .
+— Temporal Mi fdevence (TO) .
+
+31y
+
+and Swe FO 4 caniathiaat gor deatng olatased . whey sme
+
+Tama rlasa sed dune mache apple the MaChne Leowmning.
+algonsums and tH make Me ACLUVOCLY od Tam mg_ dado
+sel as AD]-. whey dome tre lado Lest g \nere TS Wod
+yel applieol he Machine Leavnwng alan ridum dhat why
+am destmg alata Wave only 307 oF ACOUVAY |
+
+99. ko dma Older w ne lala we weed to olo the pyoLessy
+
+US, outer Techmeac WM Machme nrg algondnm ;
+~ Delection: Deteot Mre data tn Me lata sed
+- TImeutadon: tnd dhe Oudleer “Lata mM Aaa set.
+20. the @hsnueus adtnbates are Ascvetered I9 beause
+the Value of due cata th tne olaia set ave TW ae
+
+Cuomartodive dada and tn Grn CoMpresre TWA A WuWM bey
+OMA alt Me ala are Gn Compress tm we Yl (iy ber.
+"
+Student_24,Success,3897,2,"Q24, Q27",12,"!
+
+A £- F ee
+
+Hs
+
+20,
+01.
+
+DAK
+
+=> SS =»
+
+D> FPF wBoawDa
+}
+
+Supervised learta nrg rs a IY pe of machme lear” thal use the
+labeled daly whreh means thak we hay fo yYorrde all data even
+row amd column amd alco ewnected ovll rue then Ae macthme agi
+ctavt process all data sel wrth specifre larorithm B like meay fegress rom
+
+DN Riv be ima Hy ~ paler r thaf tm reash Aye the Cypected 4 ya ly
+
+z5 . ‘rs 4 oul ies asl applreation ¢ of date SCIMce :
+
+_ Fate bools - Face bo ol hag uke Aykn Scrence with varpous of things, |
+buf Onl Maroy Mom Use M Tuy analyze A¢ & be hayn
+
+Che like on, what vrdeg thy! Usor
+like fo wate ther Fate boal wll otay| a owk Hho te conte f
+ho Wty Ju recommen dy hon.
+
+ldxe wha't wer mott/
+
+DOU; SoS) rte FC + yh
+
+j= Banbomy, = Hoy tie ate fo etermme Hreir busmees play . Bf
+mput all date fon, Prev rows fer they can ld naw hal it
+thee wealrtrers , what h — _ whal to Geake .
+
+GG. Structure day.
+
+P haveing able , ww, columy
+
+most Galas are shore m excel pyle
+
+» wea for datn Scrence
+
+, Example: excel csv file
+
+Com - Structure data.
+
+~ wot 100 7e ethuc te.
+
++ Some port Clewr , some nh
+
+» vot ay by rea «f omn poe ro shuclre data
+
+a E vom ole: Ae J FEM Ale.
+
+07. bot Culler m dole cs a prorees of lett daercf the
+
+un group data . Tht md of dale com Teac} recut of our
+mashme leaywm too, yee be Find it 6 ining Bim the dake sof
+
+lhe thery value’ dees not male come f the Aafasef we Cann
+dAclermtn @ rt by i L-Scor .ond cu} re © Utley dala > f ry rs
+wp tm Ow cont hon
+
+log Batq ne rs A rype of pPrecess hal rm. uted fo make
+Sure Hah Ou balasel »S Sty EN any by Ie process | r¢ has si
+lep m Adta pie prcessing mena dae proton erg
+
+°} wemalitaton ra reeghnry wt that 5 rmporvteml py ke wry b ecaute
+rt wil rowley ruke sure Mnal Feature Ny the hake sop Ov Scale Ady
+hebwum Oand4 co the proeas gf
+Feohme seems balance.
+
+Ke mm le - men ¢ aa optim rhe airnouty f af ob rect tL haf we
+ie Want rhe Cy tel} ty be lp k-meap s all obret wre not
+
+assmaned, So we have by ge spectha amak of kh de ad ax k
+
+lenmewns le find. the oby eck.
+
+$9 by per param chure oF cnathme Liawik* wee s ota hy ef, Ces rf reg brn,
+metre, yorm «| a ram, aut tre was
+
+au. dy Phe be be low % ott elas ptiors. Phe tired
+
+ome. I will ex plam Why .
+
+-NN com go bebe. Decouy.
+
+44.
+
+One ret Phe bes |
+
+First mez phe pound ares Ime rs Sepearate the 2 obsechpelf
+ek dint » to cqare | the spre between deundar Ime fo he
+
+ddled ne also maxtnrpze. Phe dobed time fo Prrang be alco ve f
+rowel wth eaih obey
+
+~seemd : both obreots has exceed Ahe hema me whey deve ng
+wgtah bo sm sti sail Bl wag bree | Chowlo w pod — Th Lay
+opie.
+
+: thytrd . both obre cf ore aporate ch fom legumd Ie dwell
+
+hal wecan see thal, beth Ime cay qe fe pear mth repher
+oor-cok bat t dnd nt. CO Firs} me st fhe a
+
+36. BP work m SB SUA by. Tey He maxrmne the space
+from Tondo) Ime te dalled Ime and tum doHecl Ime te obp ech amd
+| maket the Pipes Plame ott tall
+
+$ ce.
+
+oi be tucen they ,e8 jp comes PAL rey
+
+ond gr sow af aeciracy For testa .
+
+For mm faca oe thd: Pha rf hur t /2 dei tere) Co af Hie Shey
+wt Cin S04» Machtne Ardent use gy sae a9 Ptth which docs n of
+nate fro ther datas ef , Mmawhe theme [x #8 fare bles pet wi My
+ublror data rs testy datasch rambo dala m phe Aatasef
+
+Ard ook use elassiticatim mehr fy delrmme whelher Mie - orn al
+: nN af
+
+So,vesuoy om tolea, dee M1 chould alo lata fore-precersmg chaos
+pr Algorithm, dup the olaln £ lesen Cleancng dad te dog ssi/rea tm
+mel . |
+Nery S% PY aval: rSCF the (avers m a? anal
+data wil | rsult dhre K on tile
+result after rnpul proyer Kala.
+
+24. Mechence |earomy challeny -
+
+~ Papmsme: because we bay bo tnd the hddatarl wre vg
+/ A a
+
+Ire Computer , bh ydiad
+tapmnsie. whrth fs dee"" agli ath rota IS al po
+
+- aecuracy srt wil ato bermg partion of eccamety 1
+Bey dont wie grape dala we dala py, hss
+
+or jot de, o/ Or ith, ana of fe
+| re alse a gi te io Ae
+
+27.
+
+~a?
+
+di Hye Con Pr phog s
+"
+Student_25,Success,1790,1,Q23,11,"a.-» - P
+
+C
+ft.
+b
+b
+L.
+i
+C
+J
+b
+
+7G evo
+
+‘\ e°* on 0 e
+VKaamys 1 14 G) 1 STON
+
+egy 5510""
+
+handom pores }
+boo $1) ""
+) eva
+
+Pit
+
+Point G
+
+Meayy
+
+ba,
+
+ry.
+
+feature celeclim
+
+yer Orel:
+
+C Lime sexieS
+
+235j0OnN
+\ Logi sti ¢ peqre?”™
+
+l\am ( node | to bles)
+
+Cc. parvaynetey® of ML algor'
+\. Tree
+ioe h\ony Joagena\
+bp 10 { (Tf, WN)
+C. P\argt n pow rt,
+
+“fage ZL of A
+
+Zi.) Supervi Sed Laacrenting 15 an algor Nae wet Lhe
+Ai Ctar ou
+¥ als ae on in made aa bet | “ er rene
+Aotka. Super V\ sod lewm ie 3 \nave . Io VN 1 Y\
+Merl SVM. vii
+ve Qiet €4
+naly $9 is seal to Pree
+eSSyOYY AYIA )
+23. egy |
+.
+| Coy\ti vous Val Ue ; - _— . - eqer
+\K Av S an ° (
+4\.) \A iM yt ‘wena ded
+; Ey &
+lS List ieee
+oye Far ni (in KW )
+Se s ( a J cel [ ean ee
+i) |
+wo chat ) Oy as 2
+V4 Eluci ae Ay
+“—
+
+vn een
+laser 1S
+
+L CluseY by >! wal lity
+§ 0\ Algor | wm
+
+ait tO Avy dec
+
+Wal” i}
+
+pes \A- nea"" C
+
+daiase of |
+
+ey VI | 1 .
+- a Be in AraC
+
+nae eri 207 lym |
+
+lage. ) of A
+
+wl (S eel) ov go"" te 4 sta in
+\ mit pe easier undlerStond by kernal
+_ Serni STYUC ;
+7 | | siataiaalain ao to iS [ow - ery Zed 7 | tO
+LM r\n Cay) |, hare UV eY — a IZ ; ar . “
+V Tu Van
+like. C SV YML.
+
+2B.
+POA . ML On\ en There may Step Sueh Es
+Darton - Canty date tya wi storm Aare.
+r| ode : 7
+} 1 5 (ed be CBU SE | 6uly 40 +, ol
+nw COU CY bodween data Lat Lee proviele pup
+99 4, of V\ne QCA CY
+XE. Merne) work iN Sure 1S callead Key nel tyre.
+4h Ou | liey iM Data is fine Dot or L\rat cA ¢ +yer™ 1
+| ; | 00, 4°
+\\ve ope Her ord on wr nge ON * 7-4 :
+Go Age qoo 1? Hite °F
+ast on tne performe® of \v , Classifiers we Liner
+bagnanyi€ ;ALv\ rr pier 15 Shoom Let S Ano! ine dato
+Wet, neo Ine tS 11 (we ao CCuUyvacy fv ty vu) m4 Ana
+
+geet
+
+C |
+Chine lLeamMii le
+y gevit hms
+
+\ yey payrnm € bey ¢
+lewmi2e
+wade | Varid |
+i CA C5
+
+1S ML o.\govill
+
+of A
+"
+Student_26,Success,1195,0,,7,"F&F
+
+MB
+
+|
+
+DD. Vablier detector 1 He process of sepavatoy odd treet, tn dey to
+
+Mn
+
+atc GVA CA
+
+oF ward \ fun al Oe NO FIO:
+
+iAUIND FMC wr ae
+
+th. Su p ex vised nena, ns w ew A Vive v\ model decber
+
+{
+
+———— SS
+
+~
+et et
+
+ave lebe lea .
+
+ik’s Wen sed te coprove He accu of We ML bael on the
+cestony pub. EX, Bowe Sy.
+
+TAS. Tro oq applications of Wha Serene
+
+~ \Sealy y Logeas tng : by anal y sing, tle previous wertley deka
+ue Con phedreh awd pee pae fox He UP Comm ine weet hay,
+
+~ Shale price pre dict : by leav ty about \e Sto ly price pote y
+ON Tran@ we cam predeh he stk price tw He ful uye
+Awd XO ite {\g mayket on dle 19 ht tome.
+“ye Shes cluved Dak
+
+~ alt He data x labled
+
+_ ali dota haw ry Cortves pond ony dota rg.
+
+~ yeaty To ued 45 ML motel
+fCemr SNvuckuwd Val,
+_ al We data % ot Cartqovrmd yet
+
+— Oks \\ a nu\| OY wrss "" val AQ
+
+— ical Wlrecny by \ Y yacw a4 act.
+
+.——
+
+2%- Vote pre L processing % Ae gYo ces a get ivy, ad of ANUS eyble
+date such val valere , cleanse 4 and arin ry. 4w data m other
+
+Tes mee the ail md cl hie edt ecienb at fe ak att
+
+eomme® grime
+
+Ak aw va Means vewegant Se wen Wale ¥ a take pow
+
+mite Aalloae ot “ML. Ake CA lect ion Avra trai nr, Have pele) ; f)
+"
+Student_27,Success,582,3,"Q21, Q24, Q25",14,"
+21. pores Leong TS we eto vate d tk ocd come 3 from 4
+. as
+25).| Yo wrayer sin wT? dobo- cc7eule are i Oe fel oon
+Chayeturedl daka axe ; ype - lobee 4 Yoods ane ae, wa ae ee =U tsov)
+ty Sem7- ctrutkstedl doko % as obype ot Jaber rok 15 | “ey
+euclt zabron techn +e
+
+To Bk sub on Oukliex ™ Gore res agit 29
+caplet plo “a Rox plo and SUK anotle:
+
+96).
+
+lake
+sore was fy process ancl
+
+ras a “yah
+
+24). “nel so a wy ~p
+
+Qobo. mov malszabTon
+Meck te ces A.
+
+a a tance Poy A
+
+. 7K a geen rer!  .
+
+(2) (63
+
+OS oth pure can be Lemalcond, b i
+
+ON TS Nv A ee
+
+TMC ges’ Ton oy grok
+
+10, enor
+
+"
+Student_28,Success,2543,0,,9,"a > 2? * #F
+
+PP
+
++ .| A
+I$ | 2
+19.) B
+
+\. 54 & | * e e |
+x SUPT Cod Learning mn the machine Low mines algo’ Hann 14 5
+LAe alooy’ Mav~n Let Oe ancl Laan d¢you. Me Label dada sed.
+
+Q4. Mortar PTE P10 CES sing iS (Age dorx Claaning hata Sot. Prag ine gow Mav @.
+is dato cet \net have alot of ND Value, CO Aoy WAMIAG. your VrOy
+Clean. CUG AGE PTC PYOCOSLIVA «ee, during AWWe pTEPYOCLGGIVg Vl CELIA
+he MIIGGIND Unlre . i Los +0 ll olecise. Ao Le Yep! ote OY lotete
+
+and i + tind Une. Out lier anck eut j+ oot (t UUVESSAT Y ,
+
+Ble. ® ne, 45 yt NN ehagslds er
+” Dae, picture, Hae. Lawedy Lounnari CES iS WV CLAY
+
+~ as Chow |
+rr V+ not bot odiwral ep hrar we Wa
+
+\
+0 Me wode eo bre
+
+* 5 ‘ s Va
+rc we weed He lineay boandavies as Dat ag ik Var f YOUN
+
+Ina woe
+
+_ \y Liner GOVr0O AS Hre. tirvet Bwe, |; weary horn Aayiac ie Very
+Clove Lo fhe nod CG .
+» tve. Lac + cM cabaret fio : \} 15 ne, best O9rionral Ginoe.
+the, inoar boundaries ted Gtay ju he vrtaalle roucd tay drow vdele,,
+chimes nditonatntmonenonnaunsbsnsanmmenimimnnaniehiensahesaaiailetiiadadlibaabinipaandsaevenaea ae ese aaa a ene
+
+D nach @®. §g
+
+Be""
+
+- ~~ =
+
+I 00 0
+
+D9 e+ mode) M\ 4h acruvacd doy Me, byai wing dota CAUCE. given
+
+low with boo hing date Get
+° Nive ) Wes
+ehoulel Luvprgve FS .
+
+WAS L Nl acgunra Ud bofore.
+
+AY OF OLEUVALY _buk ke sees
+whiuk 1G old 20%+ 0 wmode \
+eG eiwg dasa eek ko vray uve
+Ivylement.
+
+: O 4 lec. ‘
+IA TW [A ean ¢ ail 90 mitaw WW OM yr COs v |
+
+; A-NN -_— -
+in Se Nec Ae Ap At nol the. Aistonce , ot ene anol CHOG5 vo),
+
+for Final in g Line. Aigotancae ete hove tp dungtion and Lat fraw
+which tg & cell Havaunting Dishance ro, UGE Aw COL®& oh categoyicol
+Variable. ana peter Mrak jb veaurrecl oy noymndi tak jon Foy
+Goalivg dlata Tw Tavge, wage. ow \a Kak we govidle when
+bailding: Abher Baa Hot we have em owtiviky tor whing 14 erie
+whith — Claes Gites Line, new clata will it belay belo +0 Knot
+
+Class.
+
+oud ey in the puta is Me. UNOS S cry g Unlue. baat we veel to dolote.
+
+"" hor OAM. Onawrinla. Wot Vy eel) ur ne. AC) Gr 04 opople. and MAO Cd of
+
+data howe two wuevnumber bub come data hove Maven nam yey
+
+20 the data that ave a payee wumbey fg pre OU ley Prod
+OV
+
+we need to dodetes Poy yodace # oyu Aataseb. Loy finrol re
+pil
+
+outtier We lave A uncbion .
+
+0 m cunoly Yre Aepondenk Varnible grdependt Varaible cau have
+Hnre OF moye. bat dependent a Veayica ble. Ihave. owly One.
+
+a s -F)
+
+LO.) Distinguish between tho fovwe :
+
+1% Hho etructyeck don to led SB tyarchure
+
+PIS wore :
+¢ E454 to undlevehan, Vien in
+Cewrg-~% iru oben VO oho te
+
+Vane. ly
+"
+Student_29,Success,2199,0,,15,"O)
+
+Ga wy
+
+_©&
+
+3
+
+wm i>
+
+(e~
+
+Go
+
+(>
+
+94 Supervis ed \egmin
+
+— by pe of machne erie
+ssion fo \eorn. Th 1s Trained ""4
+
++h od re quired Super V
+% on ani use A far
+
+Hi Aslegd dokaset and ih 1s
+
+class. Cy call Ov) and pequeer allt ah bhem s -
+Oo. Model ML aries ga?) sf  accuroc Loy hai ie
+
+4 ar acer an a i+ ha 25 ®/5 ye accuUuTrTac Loy \ ang
+
+F shack <0 The model 4s Overfi tHng .
+
+9, Re OV eSs) On oan aly sis \s the pr cess OF pre OT chin 4
+5. 3 ery aha CN Value
+
+( Lorget ost ables | based On a
+
+ma ne one 1 na ep RN a en\ VAYt eles
+1, . Tu O cha\len aes of m actite ba or ning ~
+
+- Finding dartaser eS Very Le digut pro cess hat stork ¢
+
+ara er P oce<sin 2 |
+
+\ Mo over hth ar nor anche Shee
+
+f~\ mode |
+
+—
+
+Troe HHA he
+
+ans ot data science «
+
+cobete checker | AT O Q NOs Be At ceases
+
+ee
+
+Mr) CA) Or a pel talkie
+LS - - Weath care =
+| «nok ok | crock pre dre bron
+
+-”
+=,
+
+S 2 ust ne <8
+
+‘ people an j Ws FWeAN ore mn the Form 0 :
+
+\ ables ; EY ample 2 Recor as im data base
+
+Seri - chructereA data - duta that +ebuevle by
+By am ple = cota Th 2 gdh
+
+pro Gs a ESTE On” en mac tince -
+“\here Ore S C0 NWon mraaas mn Finding 5 ut ter -
+
+_ \izsua Wea tion
+bt - score
+
+r TOR
+
+LY
+
+92 | cleaner VA | Tran VOT MTN ond — enriebin Aata to
+pie pare O dataces Yrak can be wed more etfec tie
+\e orn nd Tro dels |
+
+ln eA NG machine
+
+| ata normal iiobion TS required Say K - nvru Aue
+be The algow thm used in K-NMl, bee med to scale
+yy, m ad ara parr s $0 hak S cakter K data point S won
+= i C ox wee Ae ao Corn each other
+
+1.
+
+30 | ¥ wae mM WOW atknd ure « ON e Ais cre nie tx ey al
+
+| ren ONTLEALT ON bee MIG Wes
+
+(srodient descent is used bo oprett op timine the
+
+%,
+D oy be tiey pert AT THANG eS... Fox
+
+nl oars YY aR . ararre Fers
+
+| example 1 ta ay 1+ Us eh to MAK parecK marginol Value. at
+
+Pk oan ke means algorithm yefey to wit Hin
+24 |
+
+. a re
+
+oye | A. Recepratle veeulh bud com met be conadere o
+
+On Q) Yod pervor MaNce
+
+% - Unaccepbable ev ther she ro de | is over sit or
+
+On ren exyit
+the margin al value
+
+res ult be ¢oeet
+
+C Vers, ood
+
+\ Wades Funclten Kernel ts a func tron
+
+| Lada
+
+SH. | :
+| thal generate Hyper R lanes S ~ - _ th .
+dAimenions _
+L) yp We parameters =
+
+™9. |
+
+—""
+
+—
+
+enX YO phy
+"
+Student_30,Success,1804,0,,14,"Pye |
+
+¢
+
+1
+YA
+
+'
+‘o
+
+Ks |
+
+= ee
+
+
+AO
+o
+
+¢
+:
+
+mere rd ependent- Uav, ar. Ca x
+
+|
+
+— land lin - ae Value
+Dud Tey detect TOR
+
+=
+
+Cf YU CtUure 3 data
+— dish good Organi 2atzon
+| Bx. Exel, us,
+Z 2nsily underghan dk oy Cam putia
+
+SUP ised featnina 1D (a type mecChine Learnins okgor: Horn Ha oat
+
+J
+
+Use Lobeted data to tram We maclene Leanin ; . oT 2
+UY
+
+Kegrescion anuly¢is 16 ise ok toy puper vised! panne) £0 foo
+
+7 Own i - oly “ cled dato,
+
+—~ nor red good organi 2 aires
+Ex. Ouce himk, XML
+
+| | tor Pwo - HOLES Sve
+new to pr ho A pre f :
+
+L edo TZ Mea vara COM PY -| ty Aver Clow \
+
+—
+
+A
+
+e). lwev = Q _ 1.8 (LOR)
+
+Vale, Pre- proce 5 $3 io? & > he PrOCess a handling Vie chata hetore
+
+) ae es nal és - % { YC ds Cte r)
+pass fr on th mMechine Céarnin al goritm te ho He dp
+x la
+5M. aN ly $75 su saa data pretty _ data clean ar ee
+| (
+
+99) | because Dat. normalization fs sed to scale Ae huge dato.
+al ;
+CO I it Cay; lee presented (r & cmmallew eat | .
+pam hac of
+@!) le ic the con shunt Haat he it Con loe represen} oh (ee He arate? Gr
+x
+Clustew »4 Hirose peloblcel clatn pons.
+
+Oly) Fae 5t clas sitior is Vue best the ow cles citer .
+
+a | Wecuus e correct Cate classification
+| ond spaces He fo lines for trom tac ey ,
+f
+The send and classitiw 1S good Jor distence ta lines but
+
+; “The ord loss; Liev is geod to, dato Cla 54) decatiol bet
+
+but tue space between two | lrnes AXe +00 closed ’
+
+Gortmubus Wlue Can Le a4 Valve , Exam ple A ler
+4
+WL Cow Arseretire thom by fool at Value loeluncl the C.)
+
+t 7 below Sf wil be L. (4 it is obove S it will be Q.
+
+
+C2
+
+Neel M4 iS sail gooe Since Hi @ ate, othween {rar wd
+
+— Linear Regression
+_ Logistic REGrELSS70 1)
+
+— support Vector meching.
+
+— VYerysion Tree
+
+_ my 4) clase # V date Aussi tea tion correc 7
+_ 4 6 keip SWACL bedw pean feng Le lin 28 aS fay 4
+"
+Student_31,Success,2940,1,Q28,15,"I.
+
+NO
+
+bliss
+he. 9
+IS. >
+OU.
+ae,
+Me.
+tM. 3
+§8. 4
+ne ee
+
+20.2
+
+fase (1)
+
+Auswer all Ye Questions :
+oe hs Qrffrns tion of Supervised Learniig “S Strategy 10 predlict the
+yu: ercley {0 Cateqorise ef dota O'y classity of cata to (te Covragt
+Type.
+Od. bh VE a% of Ceccle racy for Training dateet ard geves 30 “|o
+of ares 40° Lestine dataset, tt UAC AUS Hat pte. Chir alan”) KH 4.
+* Supers sed weaching leayui 0)
+- ""panied Nore flu aay OY predicting
+~ Ylore accuracy of prrectiching tre dota qn fue future
+- Yetter machme | earning rev awalusing F Comtvolling chats aud
+Keep we clala
+Aten Veqression Aualyss e he cumalyss heteveen deper deat variable
+prom lho¥t of drew aud clotaret. Leatu y=. prow dep eucleut coY Ae curete,
+dela to pred ct fie suclepeuclent oY Ukacturate data,
+eit. Fluctdate bith; Paro Challenges of Machine Learn ied:
+= Scallelos lity
+ba Capacity
+- Seed
+
+Yaae (2) of 5.
+
+WS Lest out Orv Lwo Weaior applications ot clata Sciences |
+~ dell Onclev Vedlsction s HeAp ussimess ot re precluct .
+° \/sdeo oO’ AUdso Prededrou ; Trem the urodule hotv to predict Hi 2,
+Qivew debe bY earnitg {vou ~ ots of clote.
+
+oO. SDstg wish helween We fers of Structure gud Seui-Struecdured alate
+f Qruclured Qala
+- Qifwmed data
+| - Rew aud Columm (Table)
+: i Colegorised Clete
+- Cleared datatype aud cletatet
+« Fasy 40 quderstarit and learning
+
+» Sem;- Steucdured Nata
+~ Uniempletety deta Sef
+» Hol? structared oud half unStructured
+. yest ot dale are Structured
+
+9
+
+Betier 40"" learming comd testivg
+_ Rreed “rere eprovemenT,
+lt. Find ot on Outlier wu the Qate:
+| . tlsed puctf rer urodule +o gee MWe dele
+c Boxplote , Sealey , Linear Pegressiow. wmodute...
+m Dr fue UMWIWir ond MOAT UAL, bLOpE of data ‘worder to Cee
+7 Fomulent : Hin { O- dS I0A ) % Horl A+ 1S IBA),
+
+28. Da Pre “proceso 7s the ty 76 of date which already Babi at
+clasity — a of data aud yt 5s qucrlity deta fov goed preckcting
+and get a ligh accuxalegy result,
+
+99, Veda normraliration i required yr KURO ( Kk eenest Urguber)
+
+Hecatése :
+~ Fas 4 40 cole gorse pre data
+ie [tig CoCLUATAHE LY
+
+Surall er [ess cde uct ion
+
+oe Wovtce already Cleaw awd oped te"" ee dure, eerste.
+- Speed feu ter,
+
+AO. (Contimuous altibutes are discretized T+ og due natured of
+cela quat we cer yot Change, (ve con uot represent a$ unmerrcial data
+that > He vratural dota, But tO [rue Prat Coutinreotes attributes
+arte, dd scexetined |
+
+oy pe oF dole wunrher,
+
+Aa. [Vame fens 9 ad auteeecin OF wachrue, Jearuing culqors TH;
+
+o inary
+: Hults moma |
+
+- Vaclio ,
+
+Vowge (0) ot S
+
+AX. (Hrachert Descent Hs Jue Unsupervised learusg tor Predlictioy
+We cata.
+
+SU. Bosed ow fue Given lmear oundarres pt SUM
+- The thyed 3 prcbuve te Gaeatey Han if eaitl off
+. Long Aistend and Short distoud belweéu frig
+- Short % better tout eventing iS better huevd ou the ais crgpou,
+
+3S. Yada Base Peunetiow Kernre| cv0rk 7 SUH ,
+Ye fimetion till trom the drerention ¢ wrto Vat Ple qinention
+
+TU polyue Mary,
+
+Yous (Sot S
+"
+Student_32,Success,3170,0,,10,"I, MCQ
+
+4D 6. P 1A. D 16. ©
+2.8 +.B _— a
+5% 2g ¢ A>. ®B '$. DB
+uBR 5.2 ya. si
+5 Cc 10.8 is, B 26. ¢
+
+&
+WL. Answee the E uestions -
+
+LA. Supervised earning iS a vy pe of machine lear ming
+algorithw that alcec One OY more input Variables
+to predict tha outcome. Th ts trained on labeled data.
+We common supervised learning merheds are Wearert Neigh
+Neiahbor ; Naive ey es P Decis fon ‘\ree | Linear TEUTESSION, .,
+2K. Data - Pre proceiina is the Ffireh and Most rporton4
+step nw Machine | Care A\he quality of the cutcome
+VS good depends on the data Pre processing Dede
+
+Data - proprocessiy, is a method which the data SC Ventist
+iliac OY te Vonship and structure at the date
+OVA my oa “_r r
+
+A 7 rate nul | values , changing date
+|
+
+!
+
+i
+dimension , Trav s form data
+
+‘Then , SAW nie aint reduce data
+
++ cone low to high level add
+
+Wala and en ham ci aan dl 4
+nda J Ware BOT: | y ; . ny
+ana 4 ally p | ¥ data into 9 Loy Training and Testing
+
+QS. by, major applicatic NS of data SCA\CNCE ;
+
+- Machine Lecattinngy 1 7+ VS used +o angel Oo made | OY ayy
+
+agent vo pred ct, c| asstty OY perborm a certain
+Task . Example . Chat CPT Coen Open
+1 Date Analysis: S574 is used Fe Bia Data or usaally
+in Atnanctal sector which ts allow the users
+Xo gather many data and depict Or FeSy
+vepresewt A. qvaphteect ex to shows patterns,
+2> K-NWN wee is an method algorithm which -<ateret
+elas’ gathers al\ of the pessibleg cases or variables
+
+thew classify classi fies Ast NeW Case based QV) We
+
+CIM lait Therefore, MormalizadtTown TS vequtved
+because To Ek See ne similarity i+ must O\ oes
+
+WMrouah —pmMve’ techi toss ‘eat +0 et calculate and put
+in & spect kre omens i like mine wax reqression and
+
+L- Stoce ,
+
+QY. To feud an Oictlier In the Data +
+
+- plot the daka
+
+find Wwe unusual or acd abnama| data points
+calculate Khe median of the point or use box plot
+TK a point way te Far from the middle, this aw
+
+Out \i er
+
+(
+
+ZO. Ve discretize the continuous ativiputes :
++ Ha Bn eq example of Ais Ts the Mme-series
+data. You must split the the hme frame into small
+“ pe periods and coteaor\ze TY.
+
+es ‘Ma 2 LE, =
+
+,
+oT Oya. OC ae ee => 202.4
+A a -
+~
+
+Tk Ane n. Contains _ date and times ythen Classity
+it Xo only dete and Categorize the time toa period.
+
+RG. Stvruckured vs Semi ~ Structured date.
+
+_ Structured data are ee orqaawmized data which usally
+Stores w tabular or JSON Sormak with Proper variable;
+or Column names and hrerarch Y -
+
+- Semi- Structured data are alse eraless arqanized
+daka iw a form of KML. Td as has preper tag
+Ly classify 4s theell ae someting , but has no exact
+
+Kormat te skore data like JSON ax win ated
+
+SS. Gradient deseent
+
+show the AX rect
+
+coluumpe |
+
+LOW of a. line. WA @ function.
+
+XU _ \we chal\ CNA ¢ oX Machine Learni NG
+
+— Data validation: when he model has Prnished every
+
+Steps of pre hebalianahiee and begin ZQiad Le, use
+Wowerer, the. Testing performance
+due to VA\ stakes
+
+A “Dota Cleans? Vv)
+
+§ \ow
+in pre “Precessin q STEPS |
+|: “LX Veeds alert o£ wor | concentration
+
+A -and
+to Sind Out | Change a, | oy data type
+Teptoce special charactors remaving and tytn
+‘aA. K 17: K-means ‘Ss used Lo SEPATato te Partt troy
+of the Clase |
+
+Vers ,
+
+J
+"
+Student_33,Success,2293,0,,9,"12].
+
+13/
+
+1S /
+1¢
+
+14].
+
+~C - Both AB
+
+Comp
+
+| D. Mt of the mertionerr
+
+C,. gery
+
+QO Hamming yisrance
+
+mean
+
+a real Number
+
+— Feature getecti ot""
+
+- fFime sees
+: Logeistic yeqvession
+
+Pavanete’ o4 the ~)\ algovith
+
+B
+
+B
+
+C
+
+5. Reg vessicr!
+s
+
+1” Lede Variable)
+al
+
+\
+
+Tyue
+(4)
+
+1X /. D . Non - diagonal elemend
+
+isl A. TET (TE 4 FN)
+26]. € a be
+
+at] Su pervi eA Learning, -s the machine Learning
+Hh 1 \WEC FYOINING With Labelled dAatagse+ ana
+Hg 7
+PYINT the out pat base om” dataset that have heen
+digi ned. Nis
+
+wll 23 |. Regression analysis - *“$ the al govi Ham Hat analy ze
+
+fhe tee veLagionsh iP O} Novi able ov element
+
+a2 Dato pre “pte cessing 15 the process that we use
+
+Ser ' wt
+to clean the Aataset do mare Sure dota Set does
+
+anform data }
+have ull valae WA on column Gide tyante
+a form nat Can Und ey S00 bY Com pu
+
+cmatl data , So we can Covey the Smaller Farry.
+Yan. - |
+St]. k am K - means algo vith ‘3S the number of
+Cluster Yhet we used to categories the data .
+Bly |. Comment on the performance 04 the CLassifrers “
+1. The frvs$ classifiers: 48 O better Class; triers but
+not pe vfect y of Geacas because the Line is nearly
+Hto the dato p outs: So it com effect to accuracy.
+2. The Seco Second eLassifrers . 75 the bad ove
+because, Hye Sone Jala point is in the support Vecous
+
+ot ! t} wt awe awa rawl rlaeesdco Aala pyoperly,
+
+$4 .f Conti uous
+
+J. The $ thiva cLassiThieys
+“vy OF WHS HY three C
+
+5 the perdect
+
+pefoy man ce Lassifieys.
+Because. the Su ppolt Vett
+ata propertly ana the 5 pac belween Line
+
+and data 3s be ter. This algovitnm can have
+
+oYs can —classi¢7eys
+
+more accuracy iM theis ClLassigiers:
+30]. The contmnaous atirbutes are de d: screlized 1S
+
+- Re preserned by nuyy bey
+
+~publrey aw data seb
+«qt jeys Ine dataset.
+
+i
+ae ae e a zs $
+- — von f\ ‘
+
+4 er = = ma , 65 watt 4 _
+v AiStance Vé Le
+
+a6]. Last out any two mazoy application of data
+Seqence :
+
+q Hea\h CAY & S ectoY > ASE don ANIA \yze ANn Ascoas af
+ale EComeyce ape cot7 Ov) pateent ;
+
+use ly analyze me User ntevest and etc.
+
+(3)
+
+of | To timd an outhe iY the Aat
+
+— Use Statistic medhod : to measure data
+
+- Detsignee based methed: use drstance wet
+metyicy d AMT
+
+— Dasst) hased method: Tdemtisy dato pom + Hat
+
+= | Seber keh patie oly ty *Tdendaty date pom t
+
+belong ad data Nor in any clustey
+"
+Student_34,Success,2387,4,"Q23, Q25, Q29, Q30",10,"| daswers
+S my
+A a t
+9->@BA
++ —» D
+SH > A
+6—» ©
+
+Ft > 6
+
+B coe D
+T ep
+|0 —> PD
+—a
+Ik 3 C
+13 —y p
+lh 3c
+LS ote BS
+l6— 3 ¢
+iti»
+1$—> C
+
+pege 1 of Y
+
+IF__s5 @
+20H» B
+
+A. Supervised) imate WwW Used) fos prechiction based on Labellech
+Trainin deta . he algoxitlim learn a £uncton Rem the medef
+ra put Va rrabley ( feccure ) +o the output Variables (Target)
+
+25. List two mayor application of dada Science -
+
+- bank
+26 _ Distinguish behueen the term Structurecl and dem
+
+Steuctured date .
+
+- Structured data: iS dhe data with high organTZation :
+Example - COV Sle | Spreacl sheet Fle
+
+- Semi- Structured data - ys the data with dome
+organi Zoation
+
+Example : HTML fle XL Fle |
+
+23. Regression analysis 1S an analysis dhat Wed foe numerous
+
+problem . Tt pre ct; cts the value aP a variable based on
+thre value of the other Vasiablea |
+
+page 2 of LI
+
+Bu. . Comment the performance oe the classifiers -
+Represent them as A,®and C wm ordex :
+
+ee Classi iers A rs the bes+ case : the liyperplanes
+Sepererte the data ink dwo classes covrecHly “The dstance
+
+between the hyperplanes also Great be cause ther are Par
+crown From gael, olliegioo\/
+- C1a3si fiery ® 7s the worst case. the hyperplanes cloes
+Nott Be pera te dhe date /obyecs well smce there are
+ems icalemiaities clata im between the lyperple nes
+~ Class fiexy C ® Good but not the best : the hy perplanes
+Seperate the dela / objec) well but the distance
+bejween hyperplanes tS teo Short .
+
+30 . The Continous aqttribules are drs SCrenhi Led by
+Convert ther Using one -hot encecling or uge dummy
+teclhmi que |
+
+29 . Wate normalization rs reguirecl m KNN because Cate
+Normalizaton DB a procedss of Sealine the value of
+Variable 7 the value betveen o Gnd 4. date neamealizadion
+allows MMe Comparetion betueen the dela the) has
+AigPerence umt or Scale KNN .
+
+page 3 of Ly
+
+a
+3d). K-mean Algoritim 1s an Heradrve algorittan that hires
++e Partition the datase; mh kK Die-cleinecp osdinct
+Non. OVer lapping (cluster) where each dede porn}
+belonc To only one Sroop |
+32, Nome Po.) hyperparea e}ers -
+-~ Linear kene|
+— polune mial§ [Keme |
+~ Racal  Lernel . ef
+2% . Dato pre - pre ceasing TS @ process thet take raw
+dete canel trenform if indo a format that Can be
+analyze am understood) by a computer
+Zu . two Challenges op machine lecrnin ce .
+~ Dela preparation . veal ge date 73 MESSY Need} o
+of Cleanrne |
+Pele de Curity ane precy
+
+paje Gag &
+"
+Student_35,Success,1390,0,,11,"hot AL
+
+: i \ ge \ 7
+
+_|
+
+a TEL A cS os eet eS ee ee oe LT A AAR ae ee ee ee
+
+L{. 1 Sepevised Loans iS @ pie thek We ised daha dhad hap ‘af
+tot r YAK) iM dataset and Fp} festing dataset
+
+7 Comment OV) mode! M4 } mode! IM fT | aver I 9 7. 07 atulay
+|
+
+|
+
+|
+
+for pining datay fj 4 Nuns the number of accuray
+
+cof MN! model has hig i por config e ot decesgtU: / Mode |
+
+""g VES Do /, of ACCUL ACY For paling lates ef j + mean;
+
+MI mode | for festing [Ss not er7als h to he come a 400A ide
+and need WOre time At training
+
+
+Accuracy and get ou ce0sy Pel it Might
+fae Very long dye and Wore (4 7ort.
+
+cat 0/NS BF dat A SCi/MNCE |
+
+i C Cov Sow) a Y) ° 10 Make model dob ee SOc, ts
+
+| List out ony Paro Mayor appt
+1. 5fock price prediction
+a. Vunrher OF Orders Pre
+
+diction
+uf Die inguisl bh Aweem tars : Cdructuure d amd Seam, - of ructired data}
+
+; dat a well organi2ed é daha iS nol Wel| o4ganited
+
+- Tgon , Excel Spreedcheot _fudio Musi C
+
+! for deve/lop4 it needs
+hme ana ottat if CONS: ley
+sfrucfored aby
+
+_ CON VINI mMce tor dew e lop er to
+
+(Ue For h wi | ding application
+
+bo ge Gemy-
+ina specific farmad that) |
+gllew gy fe use jor amy We may bake me 77 want
+me led fo we jf a hain) 19 qatasey.
+
+Trainin 4 purposes
+
+DQ», F (#
+
+9. Jala pre- Proassing 16 the Way of Onyeting haw
+Ld ile alt ee jer ti li2m 9 pluposes
+
+Cre 4 on} des cas ¥ iS a UM dup a V7 ved | eap ning jow
+pre diction be A
+
+"
+Student_36,Success,1548,2,"Q24, Q32",9,"page 4 / 4;
+
+24./ Supervised learning *8
+deline i tne and cprnned bade Adeg
+AAW}
+re AiO
+résult , he future dato will be ton que colt resuld.
+humax TS A teacher, ca) pew’ de oe 7 doce
+
+od Machine learning,
+
+: clhallen es
+7 ei | ; 4 Wnt Gi? accurote.
+Whe
+
+based on mf
+ble - c+ om ~ . ne.
+Solution to the P it Fron
+
+Pe evienrce 7
+
+da Cut
+
+dire Oce |
+
+eck to Jeperas ;
+a Ov-ime irene mA pw MEe oh
+
+rite He so Hy
+| prexest er their arcu fe a
+
+rocreet .
+
+eonrerime
+
+\ .woa2o~
+
+ole tne pre dionon lout
+
+ra nell
+= ute wot
+ccomey +8 4
+
+VAGUE
+prarng the Fenn
+SAT NING AS. dvansform
+
+be predict in «= Bt problem §
+
+S.
+
+UW er oe he sie trot Ane Computer COIN irrderstan,|
+
+~ne earner
+Feat
+e-
+rn 0 SONA SEK
+
+32).
+
+Et
+
+_ rms®
+_ og score only
+
+| 2] Dislingus” between the terms
+Commi « SHUOIWES
+an be readdle by computer | — noe ch to do Adda processing.
+
+Strudured
+
+An ordler do make Computer
+
+Etore TA” gpreadk sheer
+| For ecample . C “Jsm 4
+
+al
+
+29 / _ Regression analy str: TS dine anclyre reloged He numey rcat
+
+25/2 Plajov app orators & dati scence
+dota science to predict s+tnre
+ealtth Sect * we use scjiewr
+di clr a re da chro ey odor ‘ew: A marev Onkme Predichon
+Sy stow
+
+2 | Vn order te Fmd svt the Gilrer ™m \Mre dota we need th
+
+knecd
+
+me Lin To LiLokre %
+
+taloslehe aTrenoe..
+
+% |. ~_ 7n — “
+
+\ hes my ACCATACH of
+
+94 og, Nuwe or ei Aecnrary oy r\ @
+xu $0. -
+roy row nr Tre Ce nnn] aw a rer %y
+- OD“ (, ys CKWYS ;
+ae. 4\ tq
+ex visecl Lear rine, for pred ch: Gos
+
+22] GS URnsep
+
+page 3 | Bp
+
+0, | Vwcanse Lig, data So Ni Ftc + te honal lo
+
+page Ll yp
+"
+Student_37,Success,1554,1,Q29,10,"—_S> ob WV
+
+CPR & 6 F
+
+« oe
+
+©O
+
+PrP ree Ff OF eC PF
+
+‘i
+
+L2e
+
+St.
+
+pad bo Fe BoM ro of macume baie NA, whrch has /-*
+
+on co ,
+
+cx per ¢ ane value or.
+
+The a - bh B cas
+
+Semi - Gructue data pn a type of dala Hot has no orgentre
+
+hd Mm trod. derma}. The fype of dala nead to do datn clean.
+up te become structured dala.
+
+kK m k-means algortam a the number of alu On
+
+Two mapr + ap of data. &cjevce Ae.
+
+T WO we of macume — ;
+. Yard t trad ebfretont dotasef for the Frain proccess which ;
+
+dalnset & aq very mm rmportant part durma trainma, the mackme j#.
+ol the aber NOTA
+
+resull |
+
+min Sire. ttm @ oberon . if the algorttiw has bad
+
+iii Me proccessmg the shadinaad then i coubl oflect the.
+hala to take to fram: the machine
+
+To 4rd outlier m the doa we hove Uy ales
+
+— Dighnce — based. reethoc .
+
+_ Visualration .
+
+
+29. Mode ML has acta on {rata dah er as 44 Y, a . 80% =:
+testma datace} because m_ the rama, aco! f sagt be easy for.
+model ML +o yweke — predritm and tor the actual tostms dalased mace!
+Me mara i required. oedlror detectronr | data cleanup wih aS handing
+aid value for the model Ms to make. more accurote. PYANCATON |
+
+| 93. Rearessron fmalyers aS the process of urd orckard ma owd esd rTM
+rela}ronshtp ann yariq ble ‘
+
+29. Doha Normalization. required m K-NN becquee k-NN require to bud,
+
+K number of closest relatron betweon dataset vo m order by alo fhat-.
+<a req ures, dada nermalpatron .
+93. Dato ‘niall eneteeat | m a meth oA of cleaning up the. deta make.
+ie dataset organre and, understand the relatronshap of the. dota.
+
+
+>
+
+aN
+"
+Student_38,Success,1731,1,Q29,10,"=
+
+Lo? HB
+2. # 19. ¢
+3. DB 14. ®
+las Co
+Cc
+: iS. B
+6D s
+: Io. C
+6. iy. B-
+2. ? 4, C
+4.9 20. B
+i). &
+W,
+
+et. Super vised leotwing Wa modes toy prediction loare On \alle ot olay
+
+RS. 2 mayo ap pli coxiow A Ante science
+i?
+= W\ ecomrztio
+. rig ‘¢ \ Vata
+
+- neural einer PIO Cees im B
+
+We can bvndl outlier af dota ache, by usin
+
+29. deta normals Latioy fequived ww K-WN because is PYOCCESS te Frou of er
+
+CY ‘kh —_ ,
+
+AQ. by ar Mre Te sul.
+
+ancl
+
+dela 1M lo Ov Small
+
+L af Mt We Cau a Week Mars, mocle|
+
+With He + Yaw date | buf
+
+1S not ve lizable
+wel ACCUNCLCY a, since i Sy get Wi
+
+acl ~ low ALC wvalcy
+
+W acc wvatcy only
+
+@ terme.
+1 oly uctuved dat eu
+- well shruchuve data Porm
+
+a Uncles standable.
+~ COS re dalne +y AWW e-
+
+MW YOW awcl Column
+
+- Swne parts CONE otyued LLY? aud Same Pats ONG Ved
+
+A, | dota pve - PY a,
+
+1S @ proccess to cleawina guy dele set,
+
+zL ' L | UCI date _"" twa clral\ av
+
+aes of wachine |cayns
+pire i l iin
+~ the accuracy ditlerewce expire mew Yun alae vs
+
+a p. culhy te fenak OHO Siuhable deta sets
+
+{
+
+or (D
+
+
+rv
+
+LA “= OW analy Sis
+
+CeRRE Cowt} Vuous y
+
+% @& Superies
+
+Te (sé to prectict Are
+a Uses.
+
+AL (omm owt ew the perform ce P dre
+
+| Cow pletely spilt Ane data whe X clars stot Ww
+
+classit; CXC, |
+
+NY see thal 30M wy
+
+Ay out dat A YEmainyy
+
+lou
+a lost J deca ty pe of Cac
+
+Class Whey We oplit 4 Cut ,
+
+——-< =<
+
+AN St OY EY ee a OS STN A a RY es
+
+me eter ey
+
+~~ aren,
+
+A SF a ee se ec CE ae BES a
+
+i)
+
+660 A eee rere See ERE Pe i lt Seven ethene dele:
+en Raa a eee te ree OAT ne VN eS RET TAN Ci ae bn ne Tet Ma el BOT EE Cited SA OS
+
+2 we am ee haope Ee Bee mE ED Revere ewe Lie ae en one RE EL! OF 8 Nate EERE A tte REE OS mm vr
+
+* Ae ae Cie a hE be VEE TORT
+
+fh eo — <— - ae eo © Se ee el EE
+"
+Student_39,Success,2632,0,,15,"A yvswers
+
+i, & Ad. YD
+a \6 2. §
+2. @ | LP
+4. 7
+. «€ SS. YD
+Ss ® IG. ¢
++t § If. A
+g. A wh CC
+g$. D> 3. ¢
+16. 2 Ho, €
+
+Ht Supervised Learning ro a type of mache learning where wiey
+
+ordey 6
+wind oe only et, There 4 fectcher thad teh which dada has +p
+
+be. inpedted and ubich dado is hot Cxavple Th clucles :  decTSton qrees
+
+99 WA medel MA Gives 99 £ Y accuracy tor trate ing dedearse}
+Qnel rd give 207 OCCUY ACY) fov Testing data se |
+Com men / OM tee! Mz .
+pa ;
+laaning oetasef Koay pene Pn oF V4 ly 29
+T 1es}Tng olata se
+
+page - 4
+
+03. Reqrasion analycss 1s dhe tqpe af legressmn wrecle/
+here loch analgrée of which spud valnes shecle/ the
+WL GVE SOW Jakes aeol whick values sboula be ole lode S
+
++ flat are prreloyend Foy veg resgsoh,
+
+AL. tm Maane Lanning Here are many chelloages irelusly
+
+. Pinang tre correct dfn to do machire
+
+ares Cet Conmple |
+hee] b Fr.) fhe deto thi Cen : ies oa J
+
+lea hil oY
+
+- Opfimitjyrg Kafe -
+PP / Pf fev Finding CIO ant defes
+— = [0 etter Foy He nich
+
+J Fa fey and mere “Cue rato
+
+KIZy)
+
+optimize foe
+performance fedfer
+
+14 e’ iy
+
+ASN. [ho major eepplicatzons of of,
+Weot her APP
+
+ta Sctence |
+
+j ses data, -
+
+j a Marat | AIFS, Hens
+pencil 4 accurate radloh, a oe E
+when 74 ""QTM J taal i tem pia fure, an
+
+Denker raus ls te \
+pe (e fronsjete, uses
+
+machine. [tov ny Se Ty Trang foto
+veo Arie: (ana bette @ 79 ut source fe de Stel tranclade,/
+aud at language
+
+OG Diait ng ush befurcey fhe Ferns: Sfructuyed Nef
+Com - St ructureo Wicks .
+
+_ Sdru dure . H// of the calegery of Pubes > §
+
+or Fa pet
+Source are catego ri Leel
+
+5” the 6G Wee TY pe Stef. iiss
+fel wns ance Wows OO Hi f Thea We pal
+
+J tp tédo
+oud analyre.
+
+Sem Struduved fadis Most 7 rof some are Cafe chi led
+oP Lhe CANWEE ty pe Aud Ft Baier ta pe Cf dala
+
+yn Knewn Ob bn tlassifzed
+ay
+
+IB 3. {l- Yeon S al gensdim al fhe nate
+
+last hes.
+
+of fhe nun Ser 5 of
+
+an. Sad pre-processing jg ;
+
+leat [ng of he “opt dada SEf
+- Dnpud heautres ny He le
+- lee nett o techy;
+
+j'* fe ecle/ Jo be ati to less 7f
+the date 1
+
+QQ. Wermelireotran hea
+
+to molre the darby recAalle yp, 4 undérstarda [e ai,
+and tp do Hist EVAN rel s
+
+""ES nh Ke p berate se it nad
+
+a
+
+page 3
+
+agortam te 7 bend 19 ubrch data Ave the SANE Gadd ehacl
+Gré Yot Hee SAME |
+
+Ly, [ondenucess att ribreder Aye discrek red by ae
+
+mp en f elato ar€ ContTnotes oleh, arc ther Fin f nag
+
+TF Cntih wey fucl tNMeyo + Shope
+
+cP a Hy per parameter ¢ of. \Vie
+
+(Ae. leap ie
+— Wane
+
+— Dete
+o— I ndegers
+
+a Ty PES
+41 Fro) lend descent TS
+
+24, Comment on performance
+- First one so tas¢
+» | Ceconc} 6RE 76 Slow
+— thir one <‘S taste, f
+
+3b. Radial Bass fuel on Kernel Fined, “yy svn.
+
+page > Y
+"
+Student_40,Success,1440,0,,13,"‘ : : ¢ iS 4 3 ¥
+
+ne Natio pre Processing S$ G Vecnnigue Lo enol Ane deka is veadhle by thes
+
+UW
+
+MoCnrne ‘in oMer to ynote any Use ek the data.
+
+care
+
+Last Out ONG two Mayet applicabions Ck dala science -
+— CH Comerce
+Sacro - ARQ, U Faceloestyy (iclek)
+lou Wie AVotosel Sot Yre us Vo feed te The yochine
+aMeViyed, lear ning SO \ype ak cna Ching learn ng Alger Ni
+Yrok ure \elocled dadogek wa Yo Worn on Order \ Weantnig \he Rlahion shg
+Leluren Cbdatcheseh and \o predic deperce MN yorialde -
+
+\
+"" Ae pendent AMA IN ACDENdent Variable.
+
+Or widiing next ne book vr A ScoMey pret. Datu ANAT 1S be
+
+—_— \\he Oey
+
+J
+
+L Ahn wncaelh MAL tS pot accurate. L Whynk the date
+
+\, Ok 1 led \y \ YaQn \ne eccke\ \s 7 Ov | M balan ce.
+
+Reaves sion TeonMqut Tarel Way oF U Suali Sing A Aakata 15
+
+Continene You . When Uisualise YOu Wall see The VEOKe Sion UL\|
+
+TVR LE The dadrer Oi Stone bebween a\\ Hants. U
+
+YO.
+
+\C ow \Lemeon 5 Algon\hmn Fe is The Number of cenhreds
+
+of Hoan ot ctass thot hos Simpler ty
+
+Rik
+‘L Think the Clayy; Hey q q vod beca we the dir tance
+
+between two Clases daky dent 1) as fay as ik can be.
+The jecond if nor Good becawye some data fonts crosy
+
+Vne Frid 14 War ood becouse the spread % toe small hehween
+
+4 sem) -Srackured dle data. dala have different format bat
+
+Fae VO\UE.
+
+Conti nuow allyibuley ave discretired by qvouping hem, “W\to
+dierent brawn on.
+
+Grodin} descen
+
+\. ind ot ye At ante. Yenrired Tele iat uved ale.
+
+"
+Student_41,Success,1979,2,"Q24, Q31",12,"\. 9
+
+_— —_ ee - 2 ——E
+
+A
+4...
+(.
+
+re eae
+
+A
+u
+P
+b
+C
+9
+2
+v
+1. £
+C
+p
+c
+B
+C
+A
+E
+r\
+0
+
+Each quetion Carvies f WIC KS
+
+| tach question carries 9 warks
+24.| Supervised Learning iS a type of machine fearning
+algorithm that 4 lo model relation ship ard dependancies
+based label variable and used previous prediction {o crecne
+new Cata based on relation ship .
+as.| list out anu two major appl rcations OF data screnee -
+_ — commerce platform
+
+. Healthcare. Syste
+
+29 -| Vata pre- Prenenetieny ig a medhad that trasform veal world
+| Jata into a for that Can be understood ou O.
+COYN PU ter .
+
+31.) K in K-meang alaorithn iS @ predefined drstinct numbey
+Tn k-means algprithyn |
+2}; - Peqression anal ysis iS GA exPVYESIION drat could be used
+{> predict yumerrcal value, Cxamele. house price, mrecey Teh
+Orice, ... etc,
+44 To find Outlier Mm the Data ;
+Lele: We can use dhe formula below
+)_ @y- tS TOR
+—~ Qyr 1-5 TAK
+
+ay-| The last 3VM classifiers jeertorm better dhan te oth
+two SVM classi, ters because the distamce between lineay
+boundaries 78 eo hot too for.
+alj-| Elucidate any two chatllen qe Of Machine Learniv
+3 Large dataset ean lead te wrong aving mput 30 that
+ML can ae —_—s putpat
+
+— Low poerrraen perjormance and Not accurate COM Elbe
+lead to wren a decisvon Ox
+
+2b- Vistinguish between the ¢erms p: Structured ONC Sem; Structuyed
+data
+Struc lured data Sem = SY uctuved data
+_ Has a clea hertcal - Ne herical sudaas such
+such as htm as sql
+
+29-| Vata vermalizatien 1s vegured in k-NN becouse the
+data i5 too lavge 80 we need fo scale ;t to be swaller
+to help k-NN to per form better .
+
+3 [None fox Typerpaanetes of rode earning agprtins
+Support vector machine
+
+are
+
+©)
+
+A? - A wodel My Aves 33,°/: a “tloraull jor gig, datases
+and it Bives B04, O} eens jo"" beddrna Aadaset’ Hence we
+CAN conclude dat Model MI is not perjorm we || and vot
+
+relly accurate ecauge the testing dadoset Accuracy, it aives
+is quite low bat it can Frain itself beHer gree Sincé he
+
+Qccuracs (shi ah.
+"
+Student_42,Success,2514,2,"Q23, Q30",15,"t,t
+5A
+
+UA
+au al
+6.Cc
+
++P
+
+NS _ 2
+
+16. ©
+
+3A
+18.6.
+
+ASB
+*n cf.
+
+ol Supervised learning ann? type on FIL algorizhmns that UASts
+
+any
+
+labeled datast to train the model with 4 specitic tayger,
+
+ya Vhe mode | Mt is over fittihg be cause it has aN Very high as nian
+when Yamin g |
+
+but a very low accuracy when testing.
+
+a3 Kegression analysis 1S Ck D¥ECess
+Jalue
+
+ex analysing the. pyedicte|
+of q VEGTESSIOYY model.
+
+ZY Two Challenges ot Machine learnings
+
+.~ Gather the data and make sure the data iS legit, accurate and
+Useful
+
+Choosing the correct model or the dataset
+
+Ss. “lwo TNAYOY application ox dato SCILMICE :
+
+win Busine on
+
+Lo analyze the trends , ant sati staction vate of
+Customey
+
+m banking a Analyze the customer before giving the loan
+26, Istinguish styuctured and sern- stryuctured data 2
+Serm ~ Structured data: the data thal has some sort of€
+hievitical. For examples sq|
+
+~ Structured data: The data that has a Very high -level of
+ievitical
+
+and be Understood by ™a chine |
+boy exam dle > htm! tags,
+
+23. We can tind outler yn the data bY plotting the data
+and verity oF dy L3iNg ¥ the ormula Qi-'SIQR fr and
+GQ. + 1-STQR, IL the Outpirt_is—lowey data is lowes than @Q,-1s1@
+it wil] be arn putlity Under the gYOuUp Ferg e and i€ the Numbee:
+> More th |
+
+= MP Gy 1 F DAM odoin be aN outlier over Ye
+gYoup ae.
+
+<%. Data - PYSPyocessing iS QA pYocess of Moditying the data
+betoye trtting it inte the Mode]. This
+
+duta cl
+
+P¥ocess odten involve
+caning , missing Value. treatment, outhey detection data
+
+Nvmalizatyon ete
+
+%9. Doty Mormalization is required in K-NN in ordey to scale
+He big data into smadlley yange so the distant caleu lation
+
+Would be Lastey.
+
+30. Continuous attyibutes OTR discretized by ial | data
+
+discretizatioy method such as putting the data in Bin
+
+and Opply operation such as. Yeplacing With minimax value
+
+‘st. K th Keren Algorithm retey to the num bey ot Ri ghbor
+| tak ae used Lox label vo ting, Foy example, if K=3 mean
+
+that We 2 nearest Neighbor will be Use Yor Jabe) yor
+
+ng
+
+sa
+
+a, Hupey Parameters of ML algun thy ims =
+
+= Random Fovest
+
+—
+
+3a. Godient descent
+
+ts
+
+SU.
+
+-SWM1> This is the best because the lineay Classification is
+covyect and the space between the line is wide
+
+SUM2= This is a bad swo because 12 classify incorrectly
+
+~SVM3= This is a bad svM because. jt class) €y Covvectly but the
+Space between lmwe ig Veyy Smal)
+
+Basis Function Kernal work by
+dimension of g catese}
+
+changing the
+can be applied correctly
+
+Eo hyperplane. and classifi cad ior,
+"
+Student_43,Success,2922,2,"Q22, Q26",11,"THES ROSOS HRD Dan Own
+
+1 Supervised Loav ning TS a type ot machine. learning algorithm
+| that used laloelel labled data to tramn IM order ""to
+-dentifyu vaatwonshiTP dSetween inde pendant variables und
+| predict de en dant vaya ve $, ae s
+22.17 think wedel ML 7s rot accurate. L thrwk +hat He
+| data brant 1S US ek to trmw the wo ke \ Ss Wwryng OF
+2) Challanges of wachive lear amg
+» Vata colleckious + data Can \oe. TMI Pare or Forge Lawes {
+ana We have ko cleaw WATSSTI G Value wel Po
+) 4 ! > wo Oukliery
+‘ Pickin 4 algors tn yr ° CHOOS TN Algor s Haw tat best Fit -
+Bone CaSe aM lve avd . (L)
+
+2 | Mayo Y APPlrcattows oF AaTa ScTewce.
+E-commerce: we data sctence to aval » coll
+ave be rayrowr iW ofdey be PYo vide be threw Seyvece.
+»Medrenl . cleteck bea health tssues oN
+Ai rn louse d CY -coa
+
+ares A eT SA eee eet 4 TOT awe
+
+SES ATR TCG 22.42 BORTS $-ORS-BWTITUE OFT.
+
+&
+
+oe © OR 6 Soe) NR ee es 2 cere SSA ee. OE SUTTER ee Ce ee
+
+“eer
+
+NO
++)
+\
+
+We detect outlier Bim data by UST Visuals zation
+tech wtque LiKe lox plot ov scatter plot . Data that 7s
+a Fay thes + swe POM O HFOw'p iB aN out leer.
+
+Duta Pre - processing Ts a technique of cleanin
+bet ore vsnge . The process iwelude handley
+Values , detach outlrers and vemove
+
+ANA & Aatu W OTmal ¢
+
+oa. 2aAt iain,
+cm Novuralczat tOVY TS Yeni re A tV\ K-UN becuus @
+
+the smaller Me vawd e@
+
+rt, data qe Cra (Zatiwy
+
+eV the data value , tre
+
+| better tor KNN to heteck srwrlavet f5 and at Seve nces
+between classes.
+
+2 ae ie A he
+
+Sti Ke tn K-means algovitayr 75 the number of centroids
+| OY dvoup or classes that las ster lavity
+3h. The fT rot Glassi Tew TS Gooc\ lbecnus 6. tliat Azstawce
+
++d ,
+hetween data poTn ts 75 a5 fay as tt can be
+A
+
+SSS a ee te ee BE Se ke -
+
+The. SOCOWA TS wot qood because SO Wve data Dorwts
+Tike! War ra re, yo + 00 ch because The se S Pace bet we ein
+Dota pints of two classes 15 too smal]
+
+A
+
+—* oe 6 6 ee Oe rt ea 0 ee ee we eee ee er we
+
+26 .
+
+30!
+
+ee ee ewy tees ees eee «et SoS Se Se wee Se ee ee eS eet 6 Se et a A Se PES. Sst SM oe ere eee yg Pere SITE SEe SPU Sis TS et ESSE poe
+
+~| Regresstan analysis iS a tech nigae of yrsualk ZN data
+
+Haak Te continuous, Whaw \isualire pou Will s@e the
+
+ae will minimize tha distance botwen al]
+data points 3
+
+| Adtudused. wat cs data That nas clear leet labled
+
+OW AePiwitcow ands abe value hag the sume Forwa
+
+Zemr- stvuctured ot Ea is data ts pavtrally came
+| Vaiue formar lhowaver come oF cts value caw arFRer
+Foy example : Baetb—-+ Date + rs 4/09/1700. while Pate
+
+2 715 Jaw -OS-200Z , Both adaata las SaMe Wecan ate but
+AikFerenkt For wat.
+
+Ce rTinous Athrrbutes ave  Gdese Aiscretrred by Tis. rete.
+ee trme ts usual mA UNIGUE and continous data
+cS USUA tTMeE Sev ies,
+
+Cowttn novos ~cdat abtyr butes caw be Atsere tr2ed by 2 al li |
+trem rnto aifferen? PRE 1
+
+
+aS ee Pees 2 6 Se i Sr Se Se a ee et Le ce ee ee ee Se ee
+
+Sees ce ow ee We aiee eke tt 2 ee oc tes = oe See 3 eee eee eee
+"
+Student_44,Success,3879,0,,11,"RPooF
+i inst es oa ©
+
+—
+
+am
+
+ea
+
+AM.
+
+1(2.C
+
+43. B
+
+lH C
+
+is. D
+
+16.C
+
+ai
+
+a.
+
+Kw. c
+13. ¥
+
+a0. C
+
+ay / superuised learning fs Using tel label dela for prechetton . Tt will prechet the.
+/@ model tnput lnsecd on the \cble label anct outpul are alreacly Atstreol .
+
+Example «  \knece Yeogfeston , loafstic reqvession -
+
+99/1 Outter can be an obsetustton st a deta pons thet les @n an dlonorma |
+dickance Krom olner Adele. pornts , We an rad tr by perform some operation » And rb
+
+ard whisker por to Rona ask detest the outlrer
+
+von lox plot
+
+nn ee
+: Ts .
+
+3h | K om k-meon alepr
+
+Hose 3, we cay See Het the {ot one the hes t
+
+Sus | Based on the ofuen cles thers ail
+i dex nd cts next to He poMmrs .
+_ Ask « We beundary TS oF O . ae
+
+- avd : Inexe's some some date poem cnerde ne ourclary UM
+\ne lhounday. ore ate ea fiom clete pomts and the (we & {co clse .
+
+Se
+
+26 Skruckurecl Vs Soms -Siruckureck data .
+
+cotay- ctructure daca
+
+he
+* ckruckureck data
+~ Porm of SON, KHL
+cn a kam & aad, cv, colatronal dale lwae -
+_ COV) only cnchers tunel by corn purer
+
+=
+
+_ weey to read
+a standard adcie ~ \or Fully elanclarel
+
+us corresponding deka byes _ does nok have
+
+28/ Data gre -precessing, (& a Graces o& grepeting da ta forpe bekore perform on
+rection OX analyste . Me ster of dole pres ices foclude ole ta ol mailaliter® j
+
+Fencing, missma, uclue, outlrer Aeleckton , pormcifzatton , data splitrng, ana man more
+
+ateq petore toke We dota to Model .
+
+| Wame. C sacmean
+TD - +. ANONADADI
+Mf Data NotmalRaton tn kKNM is to transkormma the deta mtb a amilar sele-
+
+Goole . tr order cex€orm KEM) operation, 72 the data te not ma enmiley sete scale rts
+hut define & and kad (ts Meidpbor.
+
+95]. Appoatton ty Data ecrence :
+— health cove
+
+~ bankin a,
+
+99], For model Ni tre occur, athe lotween the bramma andl feshny delet pe hoo
+
+Yor. PAleask the kestino, droulcl be TH A range O Yo-$O {> aceurocy. There! s minwt' be some
+provers when spitting ded dhtaset for bramfna. The pest rato shaild be 80-20 ahreh mains
+ols For trornmma data and 20s fer festme clote .
+
+| r a
+99,/ Rearess' On analysts ts used Lor arclyste the discrete value arch a3 the sto
+price preciicAton , house erce or to €enck spectfte number a data .
+
+5 {, Q evetlen. challenges of Nachmee (earning
+_ the wnen ee callectech daincet fe two larvae and the dataset calectors cd not collect
+data properly Me \arc use Wnck dataset fy performing, any operc.tfon. incl one more
+Ynys tne dalesek & nok fully contars We cicsted warrcble. Tn short ts"" Data collection""
+—~ aka Tede ling) and tee cleto, tratning,
+
+ee
+
+30 |. CONTINUOUS attrCbute, aye dArscrelrrea\ by the hes togram | it 6 can be meawurable
+and can subcltorle foto smaller Piece .
+
+a ly Tas
+
+esoianion) * aa (i
+was rotame © Oi ach of am prom coe! of ef THEY nt norbaotanret hae \ee
+holier vale yalinne sap fon ar ety ot 97 . feifomge On Mis hin oF Shey |
+apn AV An) bas 9 str Feh bff
+
+i is & aa -
+
+acice hab oor sues” Ws
+prices ~
+
+a 4
+
+ee ee
+
+ee —
+
+Sf a
+
+act i nevada geen) hres ecrninsel a} rast like posi of ff toby wi “Way
+Seri, «tt dean snot Pore “+ 08a Fh ami © a? sn bende gonrhent ad! tong lta rot
+roan Svicho 08:08 oct Ishuede ity hast aif? gotind 29 facets dnubs protilge moles srk
+
+aks entest rt O% has Hale ganirisrf alii
+
+ae a? ae _ yess 3
+
+a,
+a
+
+i ee
+a
+bl ee ee, —
+=
+
+aa =} ——— een
+SP ee re ty a rey ~~ =a aoa.
+
+ slorsihky ot mapevt oP hea 2) ztaplones ncaa ae |.
+» ttob Fo vedmuy sso hat ef 46 S57q staal , ronan ay |
+
+A = Sa | | ae eee eee eee ie ee ee ee —_
+
+prin 1a widoal} Te expnatacts pi pres & ie,
+
+Jyslis bot SY owloaliy, dons sh hee spn oF 27 feemtobh istry oh nory of.
+gem ona tel nethouqe grin petiergihien nit darolals fad wan tite of phoqang’ sally
+Trepbodiis ats® er trade a? oh sry huawei of pishee, phd hon ar Keedchs oot gpmett
+
+shiarroem sed ney a fi moapstent ad} Ot hacdarth sm iad 2cOunire doer
+andi valiving ol? sthotfyttie ney “bei
+
+"
+Student_45,Success,2392,0,,7,"a dene Pe mrreneee Seana haee TEER ERS RA eR TR RE A NY SS IS TN EE EEE IEEE EMTS SRP TTL SA ae TS DOES EISEN FE OT TELE SSA STALIN LCT Ay PATTIE CP SERETE MAS TA PY ey hae rhe: | meV EN eee BP eM tONY SIFU he'e oles WAST FEES Cte ha hae Ba ge hE Oe WIEN OEE OTTO VID ALS VEER ETD ED TRAM EI
+
+Doe Senemce_
+
+ate
+
+rt et er
+
+4s sy A
+
+
+a \.
+
+dD.
+
+XL).
+
+AD.
+
+leon AA “A lyr Taw
+
+Supe vise — leans a F O tera of =marclwive leavin veo}
+algo Wawe nok \Qoyw ko yi e BG ct y\eW  V ALLS aye? SCR O-”!
+
+post ol Sey ator ak On — \alo elec dokerser
+
+| too 3 muck
+a odol MA Ts the ces ot rect wal OVARY, )
+
+shah ep\- Cowedly ceswk TW OO \angl BCC OCY Kos Tronvins
+
+whale uk pertos wed Nos tly on Raw wees deter.
+
+. ‘“y QP’ colions ck deka acrences Are
+
+-~Re coaeenmaaien Witick Sy chown tor Shreomang dabtorn
+
+~\ Moga. coonch for G-commerce,
+
+Daka vowmalrabrer qs  wrPottowt onck seq ured lor
+K-NN  ppecouse kK-NN Ww a type ol lary ace LAIR
+Lak  daesat peal  roTNvs acct KY the
+hak are mowly clasertred lbasek ow colcokatrouw
+Bk bre dastavce Delweer Cac pow ow We plaure
+
+Ar ere - OPOLESSivG NS \he Process RU Ok dha ber Sctenuce
+whe Cycle Mak  volve Cleaning, clake , rand eng ATES Tg
+daka — and log rousto rman doko. Go Hak whe cher how
+
+\S <elielole Nese WAYS aud \raaug :
+
+AX
+
+re
+
+a
+
+To degkeck ovilier W a data sok . tdntcla Nal
+VU eed
+
+Yo omcodus RU Bisa. NX ohcer .¢ e\, olole do tOW IW 2. COWS Cer
+
+Cult Lele We QZELorve Ler Coch deter wOW . Wheel cea
+
+a okey Wud rk Khe. Ass. kes. s BK erker 420 eur, Ow Ke
+
+“esd.
+sla \oekweew a | and Sew -Shy vckuse oben,
+
+-~Alyuckurod dakar One Joke Wrok Comes Wh. aw Orderly
+
+AVNOLAYS AAT TWH Yae Lon ok yows and Cdumms , for eran de.
+
+A kd locese_ | SOx Q ok goo ‘
+ekuvedd dakx ON ho K Lok 1 0 bus
+TA dak ev ee Conot
+
+~ a _ DAL
+
+\VW DI. LUAordheredk MORN ET ¢ 5 Can = cowes
+
+OS oe Yor era pe 0 SON ant Yk.
+
+—
+= Bi — i Lo = i eee doe
+
+leew <? woh he. bink Ww eel Dstwh of. #5
+
+MP aT) tay AF ok shed ar! 5 ¥ as ho} horny Dsl aney ot
+
+Hes sl palins . Oo 194 ok By ota 3 xo WREST A gd. shey*)
+
+at Vir Aapeigaed iagl
+: A oe gok lg NO 2 tisk al? Fr Daenery y ste h,
+
+Hhoesy
+
+ex? ay: ate } rt? .s
+& Ave tourde. man? bun liyasdsort? _neaurfeal Satoport of . D8
+
+haber we A aque Fiaikh srk we atid salen 1p «
+
+aby wy epg va | - anny b> hw PW he awres val? “> ~—
+
+. dasado being Sere 7 oh
+/ Ay 29. f > | |
+
+cowed er
+aa) Aid, eee MEF 20aNO) | 4p $f » FINA ONY As
+
+yA AT
+
+"
+Student_46,Success,2450,1,Q34,13,"=
+
+—
+eo vy ou s
+| Co fs
+
+=
+CO
+
+CS
+
+~ WD
+Pro co Bire|e n
+=
+
+Pp OO wD AO &W
+
+$1}. Super vised mouchine leormenin is on ataorthan ‘thet was
+trained oy label Date and tty Te predict ‘the labe| of Nts)
+impeeh ,
+
+9). M4 model Seom to have geod qecumty Lith Froaning
+Nata but tH hes lows ACCUFACH wilh Testing Meta, We
+Can Say Vat this anedel_ is overtitting | Wwe need Te
+de Some hing to Make vt wm ere Aener ali 2e ;
+
+Lé Kearession analysis TS a tech que ‘hot we use fb tind
+yelotion ship between tecture .
+ue |. +0 Chatlenges of machine arrang algorithm .
+— ReSovrce : Computation Resaure pare to meeke abdtter
+: oe. lye need te Collect proper Motq in osder +o
+
+ZE| make ow Mode| beer .
+
+9g.| Hwo MAT;OH coppli cation of data Science
+
+—) House prise PFE ATON ( Regression )
+
+> Gad news Class: Fication ( classiticati on )
+
+Werenw between Structure and Sem; Structured data.
+-y thyuctured Data; 1 iS propesly Store th OQ Spe crac
+
+Dicamet like teble |
+= Semi - Structured - Qeta Was Stored in Joon or XML,
+
+\
+
+9 6-
+
+93 | To Find outlier iy Horctaset Per are mutiple technique
+~ plet Deln WH Scaltey olet
+_ plot Data nH Prot plet
+— See The Distr7 buctton ot the Necker .
+
+VOCE § and tranSPorm ‘the Doct er otape Fittine “| oft
+
+O wachwe learnin, entegor ith ny
+
+a4) im KAN eta need +t be normedine because K NN
+. We] Ct ate We Oixtanee between Data point and Clases Py
+the Dost point Inte Specific Chass base dn tH neighbour 52
+toe doen't normale Data ‘The Mede| uoil bias AG te a Specie
+
+Looture |
+ie range od each class , Example: ""ge: Se 10 (kids) (10-18) ell
+7 an The number of Centroid oF Cluster ™m K. MeCN, -
+
+9) Pew hyper paramater ” machine asning oyrexdient descend ,
+
+ad
+cada ™
+
+Aradient escent} TF a alaori th nat Wwse 2@ Machne
+ATW v -_ =. TiKeveys a ee win} a. ia Sh . f
+
+—_—
+
+CO
+be «
+
+59.| Gradsen} descent Ts ah hyper parameter rant ng feehengn
+fechmnque Thec seed used in nadine leasing Tet ry
+
+34) Commen} sn Sim Claessiter
+
+- The Fist model Seem fe have % gor
+hecatese yt ts properly Classify he Dore ond The distane
+
+betwen boudary lane 1S large endug ly
+
+— The Second model perteime not well because “Kerissed.
+Classitieda Hee Sie ‘The Becta rat papery Lwos Over low
+tsi the the boundort, line |
+
+| ‘the ‘Third ymode| Seem tp be over ArH ns Lecarwse
+‘the Q xtonee betueein Yee boundary me B Ema) ,
+
+“ per-forynane
+
+Radic Bosic Ruane fon &@ SVM | tss06 K by CalCtclete
+Ye Qatane between boundary Le point and THES respetive
+
+Class
+
+ey)
+"
+Student_47,Success,3027,0,,9,"; ter eeteteeteneeerenmnn
+
+ra® &Q <) “ 2 <= wv < © -
+
+o 2° @€
+
+56e@B688 e 896538 8® |
+
+SS Ae
+
+Q)). SA pervised Learaing g wed to qwodel labeled data aa cain ae
+He qoput gud cutquct. Frauples weeare tke a teacher who
+inet all fle dota Tat  condace pofoc maton ord we fell He mackie
+fo Knows vat wh Hlese pqet wr produce furs desi pe output .
+
+Su pot vised Learainy hoes '
++ \faear VEATESS TOM
+
+sad logistee VOATESS TEC |
+
+|
+
+Qg. Distinguish bet woen {lo torre §
+
+~ the data js ww Arable form | — He data yo come degree of
+— _— heh te npater | Organs r4 {700
+| easy \p understand Example : NASON  AIAL SCM
+
+—Te data 8 vary organired
+
+|
+|
+|
+
+|
+|
+
+Krainter CSV, spreadsheot |
+re larqoe data base
+
+| x), Out Ker qs Gt observetrog of A dock points tect} \ceX sq
+abaormal dpiance fom otter values om a geen popalatrg . dle
+sdd Dae will be oat. 9 ot
+
+Crquiple ; dat a pow Cage) 2 VO 18 | dd, 150 40
+
+AY TS am obrecte Theat devrade S101 F ream ly from = Yte rest
+
+of Te objects | - oat
+Example . ecey 3 London ; PATS France anas york
+10 order bo fead out \ver co pead < nd =
++ Lr ocor
+
++ TAR techa rade
+
+Then ai, followrag pro cas $ L
+hPL AMM TY / MMOVT Q No out \er
+| + (Quantrle bas ed floor my ar a CaPP ITZ
++ Mean | Modrou Tm ptatyon
+|
+|
+® Regression Noaly srs 1s used to sorrch «for ‘larson ship s AMO Noy. vari able.
+
+06 woe Features .
+Fellowre 4 le Q ssumptron nat ot
+
+leagt 6g OF de features depends 0g
+
+a velatien —, Tem ay -
+
+‘le other y WE ey Lo ot lo\rsh
+
+- The depend ont features  qne: called Ave. depen dew} varrable 4
+
+Or Tres i A Se
+
+oy put
+
+t ‘The Isdeperdent features ac called te mdegend ont varrable, inp ucts
+
+©¢ Yearessors : Or predictors
+
+ey “| we WA VOS applicarred s af data _—
+|g Fran cra | ape ik CaTTene.
+
+* Medrca | agp carcon
+
+68) Varta igh ah coal | TS Q pro Cess thodk take ¢ fal data
+
+ach
+
+Loans form § it TIO a forget Nhat cat be understand Gud Tater pretation
+
+ey C8 mp uterr
+
+x
+
+Q9). The reason data sorma\yratred a i required, m KNN
+
+Because het aS youfwow data normalization B aA meted of
+scaling data Se What yt can be represented tr
+
+Q sac}) er rere *
+
+——
+
+
+And CAN al aowst{in wm used Co ¢ lao\\y classi Fr cat (on aud Ye qheeate)
+
+prellem based Oo” Features say lary Ty approanh 7 ys we Mow 49
+
+KNW o\ aoe the VS applied wT Th ‘\aage as laaleal 0 iq data, Ten we ap pls ed
+K qumbet yn order te Fag which aata Yat ard oat o K .
+Piter let me grup Kore K om Ke neared dave Tren stad voting
+
+wo. Congr der
+
+tos guttalle with Data (Norma lroetore.
+
+Koyo Kemean alaormtim ys consider cluster center iw err
+tele the g qrap ef data sef beame conver gence
+
+Ta near loundarres © these Yhree
+
+;
+|
+!
+
+differeat SVM below
+
+glow
+
+Based On nese \seear = oundarces we can Gl Hal ho.
+Wierd picture (> considered) tio bes pel for mance of ident
+
+: Erers
+Be muse We distan cg bet ewoen data priats
+
+tar | Sener. than fle Fust md geand >tetures . Jf We cer Caleulate.
+Aino AM AY ACN Ce between hyper plawe ard a tapornts , We al go S$2e@.
+
+| tte Abicd ptetune TS Me Feuer ~ So with sheer is weason FT can say
+
+W)
+"
+Student_48,Success,911,1,Q32,8,"id).
+
+(3).
+
+I%, ).
+
+lg).
+
+¥0)
+
+1).
+
+V}).
+
+Y
+
+C
+Su pervised
+
+(abe | cata
+
+tov
+
+? readstt he Outpat
+
+| -
+
+loss FY
+
+OV a
+
+inal ror AF fore, 7~
+
+nA
+
+Yb).
+
+15)
+
+Ld}
+
+ea
+
+""
+S.
+Lh.
+
+StU clued dola iF a well organ S200 chletfaa —whred
+has a propor stuctrre whrle semi-struclero cata is
+
+gong whl m  Vhe meade ar sore edeerack ClY) ok
+unstructured loa
+
+The +o sitet” inna ap Ircaten af data SCciwrle are
+
+Algor thm una = Vata Iype .
+
+Ura ota to be wady te “re m the clude
+
+A model i gues Gog> ef acewraty Poy MaUsning
+dataset anol TH 9g es oY) ly 30 J « af aceuraly Fo res ting
+dutaseh. F woubl say the moeclel M1 meade! eal
+not tramed croperly Since rf ae a give JO4¥- af
+quuraty wm ne — terhig chota $64 |
+
+D
+
+a:
+
+ é
+
+=
+
+9,
+
+5).
+
+B
+
+(-
+(2). 1C
+JA. | To challengas at Mla chine ouring ove Belta_ prolesinrg
+
+32.) Methme loorrving al gorrthm
+Veo OG POSS 10M
+
+=~
+
+eer
+- KN
+-bogvte Aegression
+
+_ |4-mean s Clu star mg
+
+2?
+"
+Student_49,Success,1354,1,Q34,10,"MCG
+
+i |e
+
+x | 2D
+
+yoT ec
+
+5. | &
+
+any
+
++ | 6
+
+4 WE:
+
+41D
+
+wo | B
+
+My | 8
+
+| C
+
+13] B
+
+ve z
+
+re 1c
+
+14 ae
+
+ny
+
+0 C
+aN. | Soperwned “| 5 On alepripamy fet took requeed bet. eapet mx oulpo to
+
+po We wold ¥-* un acts [rhe a leacker , the teacher s ihe pay 7m ond Hen te anrwer.
+
+
+Ra Mode| ML . q9"". * trovog sel awd 2) box les set a my spmer
+He vay Hal Hey split the dada is mettciewr He cledasel should be
+99 | 5. cw should be used by youdom foevsure the dada rw regio
+
+Isost- fr x WW av ound tstog
+
+Qs. Majo spel calor of dela Serewce :
+_ Healy Core
+~ Econdwic
+
+TF | We fowel curler by a | ovaly oy He data , oF alnoyy bee He abnormed
+dale ovo ros Nox wrofarsyy st dota, We aw use Apertuel Vivtualiobion ,
+
+shololkc , Ow -_ not j plot
+
+34. Voko pve “peers ya Pecceyy of — dote ' 04 eosn rh PA He aa
+
+velur, omd make sure He dale y csvreck ond wolle tov trong He adel,
+a | Novmelitohm 6 rege an |C- MV ecoue We wom eo lt Hey mae of Volu
+ot close beheon 6 ovel 4,50 sh Coster ciel Wore eHerent when we
+Kee reoreyt pointy ; od Gwe rg | axe cumany
+
+{ro kk mm lemecs alg arel Law 5 bp V unre ( ol >? ws
+
+oe sos Heine auoly ii is PLOCeSs ot shag We loys hed oul yt
+
+_ p—- fle righ) algavithes ae oP
+
+a, | Shuchaned| dala D dala tel hoy been pre powed properly wm CSV ov ex ce| chet
+
+Sewn - structured clata yo Little we ssy gl daba How shuctured data _ter Hof
+
+"
+Student_50,Success,1914,1,Q33,15,"> CJ eh
+
+cf
+S
+
+AA.
+
+poge 1 o¢ ‘a
+
+IS C.
+XO. C.
+
+Anacwer all quest ey
+
+96. De stzngursh between Structure ancl Semz~ Structured data.
+x Stuelure dota.
+~ me obta m a ae oe formed TON + Column O« fable.
+EX. Sal gdola »
+Af Sen. etrtiol ute Obst cr
+m the odafa wrth a elruoture ama Corcevend bot nox tn
+
+| & Ww Or columm. Ex. KML,
+
+ae SUPErvased Leora ng tS OO te ot “aoe nng 0 Nachmne
+Learning wrth dhe rrp cte/ lecay berth the label data. andl
+He goat rs te fied He predicleon or en oct pad,
+
+LQ © tue te {he wiodel N{ well Lowe the S50e Or err oer
+foult the evolucdave, the Madel reun vary accurate bel when we
+teot ove ull see thot Ye Nodet ro not acounte beowuae of
+pte dato cob we use to feo
+
+nog @ of F
+
+O25, Rearespren amel y sx5 re the oma ly $2.8 thet We Ze On
+
+Keg vestrton pre blem te tend! le reat zon sh ep beter een tole
+
+amd the Vowrzable
+
+« C
+
+. Tee creourcle of Qata cof
+
+ge. Mos ov opp ticalzon of NL.
+, Got Art vane (ar
+-  predkotem applcation frke weaker ,
+
+dato . we de hanollany the a Aota or NeMaleced ren
+Done Q at <
+
+25 we neek dodo normabrateen ry HW Since AN we yee
+fo port data ternfo group wrth the chsel olla. rf the dato
+Cet vs bro the accurote of grouping ov clase dr aek-20¥ 73 daw.
+$6 We UBL Ue choca Nor Mal teedaon fo + wel help the ole
+ria acrurote .
+
+H() . Continoous attrrbutes ore drscrettreed beayse Ay
+
+attributes gent are the data hak we com Sub devroledl tt ree.
+
+Si. KR wm k-meomy ager thre rs fhe numder of cluster which Wwe
+2, Bh. hy per parameters ot Machrmnee Lonyn,
+
+""
+
+33. what ra Aradrent oleacent ?
+
+da Uy od 3
+
+RO
+
+Su. Based On fee Grwn Loner bourdearces, the Aasertacateav i (ee
+accurate whem the ostance of 9 brne re a bod fone Tr Oy
+
+Wwe con ertense the olratonce ot Q pararel {ine to Lee if we relly
+closet ye rt ACenrabel or not. So the performance of dust ama
+
+there buwndlerrzes tS cecentrote .
+
+BE. Redral Bosts funchen hernel work m SVN
+
+poye F of .F
+
+ay
+"

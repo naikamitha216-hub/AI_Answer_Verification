@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Evaluation History</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f4f6;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #222;
+        }
+
+        .table-container {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 25px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background: #222;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background: #f7f7f7;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 10px 16px;
+            background: #222;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+
+        .empty {
+            text-align: center;
+            padding: 25px;
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>AI-Assisted Descriptive Answer Verification
+    
+        and Revaluation Recommendation System
+
+    </h1>
+
+    <h2>Evaluation History</h2>
+
+    <p>Previously saved answer-sheet evaluations.</p>
+
+    {% if evaluations %}
+
+    <div class="table-container">
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Student Name</th>
+                    <th>Subject</th>
+                    <th>Answer Key Filename</th>
+                    <th>Student Sheet Filename</th>
+                    <th>Evaluation Date</th>
+                    <th>AI Results</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                {% for evaluation in evaluations %}
+                <tr>
+                    <td>{{ evaluation["id"] }}</td>
+                    <td>{{ evaluation["student_name"] }}</td>
+                    <td>{{ evaluation["subject"] }}</td>
+                    <td>{{ evaluation["answer_key_filename"] }}</td>
+                    <td>{{ evaluation["student_sheet_filename"] }}</td>
+                    <td>{{ evaluation["evaluation_date"] }}</td>
+                    <td>
+                       <a href="{{ url_for('view_evaluation', evaluation_id=evaluation['id']) }}"
+                       class="button">
+                       View AI Results
+                       </a>
+                    </td>
+                    <td>
+                        <form action="{{ url_for('delete_evaluation', evaluation_id=evaluation['id']) }}"
+         
+                        method="POST"
+          
+                        onsubmit="return confirm('Are you sure you want to delete this evaluation?');">
+
+        
+                        <button type="submit" class="button">
+           
+                            Delete
+        
+                        </button>
+   
+                    </form>
+
+                </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+
+    </div>
+
+    {% else %}
+
+    <div class="empty">
+        <h3>No evaluations found</h3>
+        <p>Upload and evaluate answer sheets to create history.</p>
+    </div>
+
+    {% endif %}
+
+    <a href="/" class="button">Back to Upload Page</a>
+
+</div>
+
+</body>
+</html>
